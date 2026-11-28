@@ -16436,6 +16436,32 @@
     url: https://www.somkiat.cc/communication-modular-monolith/
   state:
     shortLink: https://link.webring.in.th/2094
+479eec6f69ca274ba81266d06f5cc520:bluesky:
+  spec:
+    title: Claude Code MCP ใช้ไม่ได้? รวมวิธีแก้ error ที่เจอบ่อย ตั้งแต่ claude mcp add จนถึง OAuth [creaml4tt3.me]
+    url: https://creaml4tt3.me/blogs/claude-code-mcp-errors-troubleshooting
+  state:
+    cid: bafyreidxvugn3vmt77pzgssqjjbnvbzchqkz34czb5jwjxie5szvu5pmwm
+    uri: at://did:plc:ecwx33hml33k454othdgdg5i/app.bsky.feed.post/3n3fgmg22xm2c
+479eec6f69ca274ba81266d06f5cc520:facebook:
+  spec:
+    title: Claude Code MCP ใช้ไม่ได้? รวมวิธีแก้ error ที่เจอบ่อย ตั้งแต่ claude mcp add จนถึง OAuth [creaml4tt3.me]
+    url: https://creaml4tt3.me/blogs/claude-code-mcp-errors-troubleshooting
+  state:
+    id: '100746876247412_1147535524902355'
+    url: https://www.facebook.com/100683012920950/posts/1147535524902355
+479eec6f69ca274ba81266d06f5cc520:mastodon:
+  spec:
+    title: Claude Code MCP ใช้ไม่ได้? รวมวิธีแก้ error ที่เจอบ่อย ตั้งแต่ claude mcp add จนถึง OAuth [creaml4tt3.me]
+    url: https://creaml4tt3.me/blogs/claude-code-mcp-errors-troubleshooting
+  state:
+    id: '117695705111019960'
+    url: https://mastodon.in.th/@webring/117695705111019960
+479eec6f69ca274ba81266d06f5cc520:shorturl:
+  spec:
+    url: https://creaml4tt3.me/blogs/claude-code-mcp-errors-troubleshooting
+  state:
+    shortLink: https://link.webring.in.th/3615
 47a8664ebd1b6a6891f48cf8ff95250f:facebook:
   spec:
     title: บันทึกเกี่ยวกับ Prompt Injection [somkiat.cc]
