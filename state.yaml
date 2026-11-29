@@ -33901,6 +33901,32 @@
     url: https://www.somkiat.cc/docker-build-cloud/
   state:
     shortLink: https://link.webring.in.th/1735
+8f8aaa623fcaccab2cbbeee103b80218:bluesky:
+  spec:
+    title: มาดูแนวทางการทำ Synthetic Testing จาก Airbnb กัน [somkiat.cc]
+    url: https://www.somkiat.cc/synthetic-testing-from-airbnb/
+  state:
+    cid: bafyreiaskdkuyrwxfncarlehaukrnpkgqjkscsvnajrxazan35m6szkram
+    uri: at://did:plc:ecwx33hml33k454othdgdg5i/app.bsky.feed.post/3n3hycmsxov2l
+8f8aaa623fcaccab2cbbeee103b80218:facebook:
+  spec:
+    title: มาดูแนวทางการทำ Synthetic Testing จาก Airbnb กัน [somkiat.cc]
+    url: https://www.somkiat.cc/synthetic-testing-from-airbnb/
+  state:
+    id: '100746876247412_1148632714792636'
+    url: https://www.facebook.com/100683012920950/posts/1148632714792636
+8f8aaa623fcaccab2cbbeee103b80218:mastodon:
+  spec:
+    title: มาดูแนวทางการทำ Synthetic Testing จาก Airbnb กัน [somkiat.cc]
+    url: https://www.somkiat.cc/synthetic-testing-from-airbnb/
+  state:
+    id: '117701453856320022'
+    url: https://mastodon.in.th/@webring/117701453856320022
+8f8aaa623fcaccab2cbbeee103b80218:shorturl:
+  spec:
+    url: https://www.somkiat.cc/synthetic-testing-from-airbnb/
+  state:
+    shortLink: https://link.webring.in.th/3617
 8fd1d837f897b528090369bd0e1e357a:bluesky:
   spec:
     title: โครงสร้างโปรเจกต์ WebFlux แบบง่าย ๆ [poolsawat.com]
