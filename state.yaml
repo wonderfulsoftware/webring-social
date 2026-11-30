@@ -44858,6 +44858,32 @@ bf1e2f5ed632fa45a543935b8ce5d4e1:shorturl:
     url: https://garden.narze.live/100daysofcode-r3-77-chatos-trying-encryption-libraries/
   state:
     shortLink: https://webring.page.link/n3K2
+bf1f4f7cf6fba4694e5ea59a5bb7f8ee:bluesky:
+  spec:
+    title: สรุปงาน .NET Conf Thailand 2026 [debuggingsoft.com]
+    url: https://naiwaen.debuggingsoft.com/2026/11/recap-net-conf-thailand-2026/
+  state:
+    cid: bafyreig6cd6z5olzny4r7wzpuznowim3sk4fl4rmvsaiixqs7mx5euqcoy
+    uri: at://did:plc:ecwx33hml33k454othdgdg5i/app.bsky.feed.post/3n3jragnkhn2m
+bf1f4f7cf6fba4694e5ea59a5bb7f8ee:facebook:
+  spec:
+    title: สรุปงาน .NET Conf Thailand 2026 [debuggingsoft.com]
+    url: https://naiwaen.debuggingsoft.com/2026/11/recap-net-conf-thailand-2026/
+  state:
+    id: '100746876247412_1149324458056795'
+    url: https://www.facebook.com/100683012920950/posts/1149324458056795
+bf1f4f7cf6fba4694e5ea59a5bb7f8ee:mastodon:
+  spec:
+    title: สรุปงาน .NET Conf Thailand 2026 [debuggingsoft.com]
+    url: https://naiwaen.debuggingsoft.com/2026/11/recap-net-conf-thailand-2026/
+  state:
+    id: '117705459985422672'
+    url: https://mastodon.in.th/@webring/117705459985422672
+bf1f4f7cf6fba4694e5ea59a5bb7f8ee:shorturl:
+  spec:
+    url: https://naiwaen.debuggingsoft.com/2026/11/recap-net-conf-thailand-2026/
+  state:
+    shortLink: https://link.webring.in.th/3618
 bf35f2e3128d04a75460881f694a4bf0:bluesky:
   spec:
     title: 'My Agent Harness: The System Around the Model [jitrak.dev]'
