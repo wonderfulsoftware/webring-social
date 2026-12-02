@@ -19050,6 +19050,32 @@
     url: https://www.somkiat.cc/try-design-key-value-in-redis-01/
   state:
     shortLink: https://link.webring.in.th/2973
+5323ec4e154261123552c7df48b80356:bluesky:
+  spec:
+    title: จด ๆ จากงาน Building What Matters ของ KBTG [blog.ninprd.com]
+    url: https://blog.ninprd.com/blog/summarize-building-what-matters-meetup-kbtg/
+  state:
+    cid: bafyreigwttxzotcn5dl7zlaj6kzk4bm4osb6febgetdy6pch46pogm2aaa
+    uri: at://did:plc:ecwx33hml33k454othdgdg5i/app.bsky.feed.post/3n3nkagxmnj26
+5323ec4e154261123552c7df48b80356:facebook:
+  spec:
+    title: จด ๆ จากงาน Building What Matters ของ KBTG [blog.ninprd.com]
+    url: https://blog.ninprd.com/blog/summarize-building-what-matters-meetup-kbtg/
+  state:
+    id: '100746876247412_1150945837894657'
+    url: https://www.facebook.com/100683012920950/posts/1150945837894657
+5323ec4e154261123552c7df48b80356:mastodon:
+  spec:
+    title: จด ๆ จากงาน Building What Matters ของ KBTG [blog.ninprd.com]
+    url: https://blog.ninprd.com/blog/summarize-building-what-matters-meetup-kbtg/
+  state:
+    id: '117713974513891957'
+    url: https://mastodon.in.th/@webring/117713974513891957
+5323ec4e154261123552c7df48b80356:shorturl:
+  spec:
+    url: https://blog.ninprd.com/blog/summarize-building-what-matters-meetup-kbtg/
+  state:
+    shortLink: https://link.webring.in.th/3619
 53421a8f5a6f8ce1ffe357014a815a94:facebook:
   spec:
     title: Fixed Node ‘ERR_OSSL_EVP_UNSUPPORTED (0308010C:digital envelope routines::unsupported) [debuggingsoft.com]
