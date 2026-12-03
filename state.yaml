@@ -7289,6 +7289,32 @@
     url: https://www.somkiat.cc/openapi-in-fastapi/
   state:
     shortLink: https://link.webring.in.th/2191
+202891c48e4080fe34cd43abe4fae98c:bluesky:
+  spec:
+    title: Trying Blazor AI Components (Experimental .NET 11) + AG-UI with MudBlazor [debuggingsoft.com]
+    url: https://naiwaen.debuggingsoft.com/2026/12/trying-blazor-ai-components-experimental-net-11-ag-ui-with-mudblazor-en/
+  state:
+    cid: bafyreidtuennaveg5lmorbdwvwl4kcy4ycp6qmmcgbkn3hwd2yl6bq4r6y
+    uri: at://did:plc:ecwx33hml33k454othdgdg5i/app.bsky.feed.post/3n3q4kgyicb2p
+202891c48e4080fe34cd43abe4fae98c:facebook:
+  spec:
+    title: Trying Blazor AI Components (Experimental .NET 11) + AG-UI with MudBlazor [debuggingsoft.com]
+    url: https://naiwaen.debuggingsoft.com/2026/12/trying-blazor-ai-components-experimental-net-11-ag-ui-with-mudblazor-en/
+  state:
+    id: '100746876247412_1152046874451220'
+    url: https://www.facebook.com/100683012920950/posts/1152046874451220
+202891c48e4080fe34cd43abe4fae98c:mastodon:
+  spec:
+    title: Trying Blazor AI Components (Experimental .NET 11) + AG-UI with MudBlazor [debuggingsoft.com]
+    url: https://naiwaen.debuggingsoft.com/2026/12/trying-blazor-ai-components-experimental-net-11-ag-ui-with-mudblazor-en/
+  state:
+    id: '117719766875658200'
+    url: https://mastodon.in.th/@webring/117719766875658200
+202891c48e4080fe34cd43abe4fae98c:shorturl:
+  spec:
+    url: https://naiwaen.debuggingsoft.com/2026/12/trying-blazor-ai-components-experimental-net-11-ag-ui-with-mudblazor-en/
+  state:
+    shortLink: https://link.webring.in.th/3620
 202b8456aeb0ada13469044af09b9171:facebook:
   spec:
     title: เรียนรู้ Generative AI & ChatGPT กับอาจารย์เต้กัน [mikkipastel.com]
