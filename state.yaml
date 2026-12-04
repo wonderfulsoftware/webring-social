@@ -19732,6 +19732,32 @@
     url: https://www.somkiat.cc/note-ai-engineering-skills-map/
   state:
     shortLink: https://link.webring.in.th/3417
+56075b9a6d9fde3019fbade037c197a5:bluesky:
+  spec:
+    title: วิธีการทำ Drag to Swap หรือ การลากและวางใน React และ Next.js ด้วย Swapy [creaml4tt3.me]
+    url: https://creaml4tt3.me/blogs/drag-to-swap-react-next-js-swapy
+  state:
+    cid: bafyreic5h4f32jllimvoftykig4svhfnuv4frj4oni5lbummwcrkycnryq
+    uri: at://did:plc:ecwx33hml33k454othdgdg5i/app.bsky.feed.post/3n3suyt4uyp2u
+56075b9a6d9fde3019fbade037c197a5:facebook:
+  spec:
+    title: วิธีการทำ Drag to Swap หรือ การลากและวางใน React และ Next.js ด้วย Swapy [creaml4tt3.me]
+    url: https://creaml4tt3.me/blogs/drag-to-swap-react-next-js-swapy
+  state:
+    id: '100746876247412_1153201314335776'
+    url: https://www.facebook.com/100683012920950/posts/1153201314335776
+56075b9a6d9fde3019fbade037c197a5:mastodon:
+  spec:
+    title: วิธีการทำ Drag to Swap หรือ การลากและวางใน React และ Next.js ด้วย Swapy [creaml4tt3.me]
+    url: https://creaml4tt3.me/blogs/drag-to-swap-react-next-js-swapy
+  state:
+    id: '117725990798650585'
+    url: https://mastodon.in.th/@webring/117725990798650585
+56075b9a6d9fde3019fbade037c197a5:shorturl:
+  spec:
+    url: https://creaml4tt3.me/blogs/drag-to-swap-react-next-js-swapy
+  state:
+    shortLink: https://link.webring.in.th/3621
 5607a85b0ecde54f7403ac811dec1781:facebook:
   spec:
     title: มาเรียนรู้การเทรดเบื้องต้น กับ Bittoon Trading Club [mikkipastel.com]
