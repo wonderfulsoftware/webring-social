@@ -59612,6 +59612,27 @@ ff84fb4335b5f14c4b66e4fa4e4d8f8a:shorturl:
     url: https://myifew.com/6719/muang-kong/
   state:
     shortLink: https://link.webring.in.th/2824
+ffa379e0a26172f0edfa1293a531f3b4:bluesky:
+  spec:
+    title: มีเงินเท่านี้ ปลดล็อกอะไรได้บ้าง [mymoneytoolkit.app]
+    url: https://mymoneytoolkit.app/posts/wealth-unlock
+  state:
+    cid: bafyreiciifby2wrl2v5kntwqd6cuw3plezb6feeipc6m7r4vq3z3ikpw4a
+    uri: at://did:plc:ecwx33hml33k454othdgdg5i/app.bsky.feed.post/3n3uswh6f6w26
+ffa379e0a26172f0edfa1293a531f3b4:facebook:
+  spec:
+    title: มีเงินเท่านี้ ปลดล็อกอะไรได้บ้าง [mymoneytoolkit.app]
+    url: https://mymoneytoolkit.app/posts/wealth-unlock
+  state:
+    id: '100746876247412_1154097104246197'
+    url: https://www.facebook.com/100683012920950/posts/1154097104246197
+ffa379e0a26172f0edfa1293a531f3b4:mastodon:
+  spec:
+    title: มีเงินเท่านี้ ปลดล็อกอะไรได้บ้าง [mymoneytoolkit.app]
+    url: https://mymoneytoolkit.app/posts/wealth-unlock
+  state:
+    id: '117730348529429883'
+    url: https://mastodon.in.th/@webring/117730348529429883
 ffa379e0a26172f0edfa1293a531f3b4:shorturl:
   spec:
     url: https://mymoneytoolkit.app/posts/wealth-unlock
