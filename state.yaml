@@ -4861,6 +4861,32 @@
     url: https://blog.ninprd.com/blog/2025-year-in-review/
   state:
     shortLink: https://link.webring.in.th/2893
+15a3705a7d0782a6dd9a8b19b7d5e43f:bluesky:
+  spec:
+    title: มาลองใช้งาน OpenThai 2.0 NLP Core Lite เพื่อตัดคำภาษาไทยกัน [somkiat.cc]
+    url: https://www.somkiat.cc/try-openthai-2-0-nlp-core-lite/
+  state:
+    cid: bafyreienk32ckibawi4xx6rcqj76sfrhlpxjrtam63e63cljuha4gjbwee
+    uri: at://did:plc:ecwx33hml33k454othdgdg5i/app.bsky.feed.post/3n3x2whsxq22u
+15a3705a7d0782a6dd9a8b19b7d5e43f:facebook:
+  spec:
+    title: มาลองใช้งาน OpenThai 2.0 NLP Core Lite เพื่อตัดคำภาษาไทยกัน [somkiat.cc]
+    url: https://www.somkiat.cc/try-openthai-2-0-nlp-core-lite/
+  state:
+    id: '100746876247412_1155130774142830'
+    url: https://www.facebook.com/100683012920950/posts/1155130774142830
+15a3705a7d0782a6dd9a8b19b7d5e43f:mastodon:
+  spec:
+    title: มาลองใช้งาน OpenThai 2.0 NLP Core Lite เพื่อตัดคำภาษาไทยกัน [somkiat.cc]
+    url: https://www.somkiat.cc/try-openthai-2-0-nlp-core-lite/
+  state:
+    id: '117735415071509188'
+    url: https://mastodon.in.th/@webring/117735415071509188
+15a3705a7d0782a6dd9a8b19b7d5e43f:shorturl:
+  spec:
+    url: https://www.somkiat.cc/try-openthai-2-0-nlp-core-lite/
+  state:
+    shortLink: https://link.webring.in.th/3624
 15f6d4c93246913afa7fce1c9f912813:facebook:
   spec:
     title: ว่าด้วยเรื่องของ Cell-Based Architecture มันเป็นอย่างไร ? [somkiat.cc]
