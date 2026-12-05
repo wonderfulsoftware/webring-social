@@ -30093,6 +30093,32 @@
     url: https://lucian.solutions/blog/202503-sabrina
   state:
     shortLink: https://link.webring.in.th/2446
+7f838c8845da9f3de628b2beb7657b0a:bluesky:
+  spec:
+    title: 'Brooks Cascadia 20 สำหรับเส้นทางไทย: รองเท้าวิ่งเทรลสายอเนกประสงค์คุ้มไหม [myifew.com]'
+    url: https://myifew.com/8694/brooks-cascadia-20-%e0%b8%aa%e0%b8%b3%e0%b8%ab%e0%b8%a3%e0%b8%b1%e0%b8%9a%e0%b9%80%e0%b8%aa%e0%b9%89%e0%b8%99%e0%b8%97%e0%b8%b2%e0%b8%87%e0%b9%84%e0%b8%97%e0%b8%a2-%e0%b8%a3%e0%b8%ad%e0%b8%87/
+  state:
+    cid: bafyreifkq6t5rdgntvwjae556nsqc22xt37fz2zpvtxh7hxk4fufd4pyue
+    uri: at://did:plc:ecwx33hml33k454othdgdg5i/app.bsky.feed.post/3n3w6y4knen2s
+7f838c8845da9f3de628b2beb7657b0a:facebook:
+  spec:
+    title: 'Brooks Cascadia 20 สำหรับเส้นทางไทย: รองเท้าวิ่งเทรลสายอเนกประสงค์คุ้มไหม [myifew.com]'
+    url: https://myifew.com/8694/brooks-cascadia-20-%e0%b8%aa%e0%b8%b3%e0%b8%ab%e0%b8%a3%e0%b8%b1%e0%b8%9a%e0%b9%80%e0%b8%aa%e0%b9%89%e0%b8%99%e0%b8%97%e0%b8%b2%e0%b8%87%e0%b9%84%e0%b8%97%e0%b8%a2-%e0%b8%a3%e0%b8%ad%e0%b8%87/
+  state:
+    id: '100746876247412_1154674807521760'
+    url: https://www.facebook.com/100683012920950/posts/1154674807521760
+7f838c8845da9f3de628b2beb7657b0a:mastodon:
+  spec:
+    title: 'Brooks Cascadia 20 สำหรับเส้นทางไทย: รองเท้าวิ่งเทรลสายอเนกประสงค์คุ้มไหม [myifew.com]'
+    url: https://myifew.com/8694/brooks-cascadia-20-%e0%b8%aa%e0%b8%b3%e0%b8%ab%e0%b8%a3%e0%b8%b1%e0%b8%9a%e0%b9%80%e0%b8%aa%e0%b9%89%e0%b8%99%e0%b8%97%e0%b8%b2%e0%b8%87%e0%b9%84%e0%b8%97%e0%b8%a2-%e0%b8%a3%e0%b8%ad%e0%b8%87/
+  state:
+    id: '117733447964304301'
+    url: https://mastodon.in.th/@webring/117733447964304301
+7f838c8845da9f3de628b2beb7657b0a:shorturl:
+  spec:
+    url: https://myifew.com/8694/brooks-cascadia-20-%e0%b8%aa%e0%b8%b3%e0%b8%ab%e0%b8%a3%e0%b8%b1%e0%b8%9a%e0%b9%80%e0%b8%aa%e0%b9%89%e0%b8%99%e0%b8%97%e0%b8%b2%e0%b8%87%e0%b9%84%e0%b8%97%e0%b8%a2-%e0%b8%a3%e0%b8%ad%e0%b8%87/
+  state:
+    shortLink: https://link.webring.in.th/3623
 7f9e7a4c7bac6600a19878b8d0be6b87:bluesky:
   spec:
     title: ลองใช้งาน Green Tea GC ใน Go 1.25 นิดหน่อย [somkiat.cc]
