@@ -1089,6 +1089,32 @@
     url: https://tech.duckfollow.co/view/duck-x-firebasedevday2023
   state:
     shortLink: https://webring.page.link/hU2G
+05517c309ae2572178e92cc0ba520962:bluesky:
+  spec:
+    title: เส้นทางการเป็น Microsoft MVP [debuggingsoft.com]
+    url: https://naiwaen.debuggingsoft.com/2026/12/how-i-finally-became-microsoft-mvp/
+  state:
+    cid: bafyreicz4w4ekk74wj5er4yzlrnu7pfsejckcb7ouqjncjtvptd5ur2sau
+    uri: at://did:plc:ecwx33hml33k454othdgdg5i/app.bsky.feed.post/3n3yoxeahjt2s
+05517c309ae2572178e92cc0ba520962:facebook:
+  spec:
+    title: เส้นทางการเป็น Microsoft MVP [debuggingsoft.com]
+    url: https://naiwaen.debuggingsoft.com/2026/12/how-i-finally-became-microsoft-mvp/
+  state:
+    id: '100746876247412_1155823880740186'
+    url: https://www.facebook.com/100683012920950/posts/1155823880740186
+05517c309ae2572178e92cc0ba520962:mastodon:
+  spec:
+    title: เส้นทางการเป็น Microsoft MVP [debuggingsoft.com]
+    url: https://naiwaen.debuggingsoft.com/2026/12/how-i-finally-became-microsoft-mvp/
+  state:
+    id: '117739076331823164'
+    url: https://mastodon.in.th/@webring/117739076331823164
+05517c309ae2572178e92cc0ba520962:shorturl:
+  spec:
+    url: https://naiwaen.debuggingsoft.com/2026/12/how-i-finally-became-microsoft-mvp/
+  state:
+    shortLink: https://link.webring.in.th/3625
 055616f37de159b7177fb06012b68432:facebook:
   spec:
     title: เปลี่ยนขยะเป็นเงิน [thiti.dev]
