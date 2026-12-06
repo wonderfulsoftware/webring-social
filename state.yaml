@@ -19514,6 +19514,32 @@
     url: https://www.somkiat.cc/retry-with-good-and-bad/
   state:
     shortLink: https://link.webring.in.th/3186
+55004b8e9a19736eb0d5b18255ef4151:bluesky:
+  spec:
+    title: 9 เว็บลับฝีมือเขียนโค้ดในยุค vibe coding [xiengperm.dev]
+    url: https://xiengperm.dev/posts/coding-practice-platforms-vibe-coding-th/
+  state:
+    cid: bafyreibej6hqjf3up3chjevsuigkdhhjm46a4h5kgvxiaxl4obhxf46pju
+    uri: at://did:plc:ecwx33hml33k454othdgdg5i/app.bsky.feed.post/3n3zlg3td3x2z
+55004b8e9a19736eb0d5b18255ef4151:facebook:
+  spec:
+    title: 9 เว็บลับฝีมือเขียนโค้ดในยุค vibe coding [xiengperm.dev]
+    url: https://xiengperm.dev/posts/coding-practice-platforms-vibe-coding-th/
+  state:
+    id: '100746876247412_1156287357360505'
+    url: https://www.facebook.com/100683012920950/posts/1156287357360505
+55004b8e9a19736eb0d5b18255ef4151:mastodon:
+  spec:
+    title: 9 เว็บลับฝีมือเขียนโค้ดในยุค vibe coding [xiengperm.dev]
+    url: https://xiengperm.dev/posts/coding-practice-platforms-vibe-coding-th/
+  state:
+    id: '117741078836685208'
+    url: https://mastodon.in.th/@webring/117741078836685208
+55004b8e9a19736eb0d5b18255ef4151:shorturl:
+  spec:
+    url: https://xiengperm.dev/posts/coding-practice-platforms-vibe-coding-th/
+  state:
+    shortLink: https://link.webring.in.th/3626
 550421e4bd0ebbb4c5da9567226d53cf:bluesky:
   spec:
     title: การใช้งาน Claude code กับ Docker Sandboxes [somkiat.cc]
