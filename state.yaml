@@ -42570,6 +42570,32 @@ b34787d3cfdba4d28577f3f1097ab7ee:shorturl:
     url: https://neizod.dev/2024/03/09/fun-with-induction-dividing-space.html
   state:
     shortLink: https://link.webring.in.th/1827
+b37aecfb7af4ced61a49fb925b7c3574:bluesky:
+  spec:
+    title: Update Plan December 2026 [mymoneytoolkit.app]
+    url: https://mymoneytoolkit.app/posts/update-plan-december-2026
+  state:
+    cid: bafyreidjg7kqwjwisuxe5hqj4rzgesdrysm5kpzpg67bg6eodsx4iykqc4
+    uri: at://did:plc:ecwx33hml33k454othdgdg5i/app.bsky.feed.post/3n43dla25tt2h
+b37aecfb7af4ced61a49fb925b7c3574:facebook:
+  spec:
+    title: Update Plan December 2026 [mymoneytoolkit.app]
+    url: https://mymoneytoolkit.app/posts/update-plan-december-2026
+  state:
+    id: '100746876247412_1157034337285807'
+    url: https://www.facebook.com/100683012920950/posts/1157034337285807
+b37aecfb7af4ced61a49fb925b7c3574:mastodon:
+  spec:
+    title: Update Plan December 2026 [mymoneytoolkit.app]
+    url: https://mymoneytoolkit.app/posts/update-plan-december-2026
+  state:
+    id: '117745031011972633'
+    url: https://mastodon.in.th/@webring/117745031011972633
+b37aecfb7af4ced61a49fb925b7c3574:shorturl:
+  spec:
+    url: https://mymoneytoolkit.app/posts/update-plan-december-2026
+  state:
+    shortLink: https://link.webring.in.th/3627
 b3a4d56c4c07e5726a18aaeae3385b79:bluesky:
   spec:
     title: 'Data Sci Boot Camp Batch#11: Google Looker Studio [debuggingsoft.com]'
