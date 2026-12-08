@@ -32665,6 +32665,32 @@
     url: https://garden.narze.live/git-fatal-detected-dubious-ownership-in-repository/
   state:
     shortLink: https://webring.page.link/nPBd
+8980190437598e6c56b2f78d2f9171b2:bluesky:
+  spec:
+    title: ใช้ Orca Bot เชื่อม Google Antigravity IDE สร้างทีมบอทช่วยทำงานอัตโนมัติ (รวมของฟรีที่ใช้ได้จริง) [birdmusic.cc]
+    url: https://birdmusic.cc/2026/12/05/orca-bot-antigravity-ide-automation.html
+  state:
+    cid: bafyreihr4bsaotbn4xop4q3xffmk6d6h2ob7v52afmb43fkua7uoodastu
+    uri: at://did:plc:ecwx33hml33k454othdgdg5i/app.bsky.feed.post/3n44xcivffc2a
+8980190437598e6c56b2f78d2f9171b2:facebook:
+  spec:
+    title: ใช้ Orca Bot เชื่อม Google Antigravity IDE สร้างทีมบอทช่วยทำงานอัตโนมัติ (รวมของฟรีที่ใช้ได้จริง) [birdmusic.cc]
+    url: https://birdmusic.cc/2026/12/05/orca-bot-antigravity-ide-automation.html
+  state:
+    id: '100746876247412_1157791503876757'
+    url: https://www.facebook.com/100683012920950/posts/1157791503876757
+8980190437598e6c56b2f78d2f9171b2:mastodon:
+  spec:
+    title: ใช้ Orca Bot เชื่อม Google Antigravity IDE สร้างทีมบอทช่วยทำงานอัตโนมัติ (รวมของฟรีที่ใช้ได้จริง) [birdmusic.cc]
+    url: https://birdmusic.cc/2026/12/05/orca-bot-antigravity-ide-automation.html
+  state:
+    id: '117748670778582232'
+    url: https://mastodon.in.th/@webring/117748670778582232
+8980190437598e6c56b2f78d2f9171b2:shorturl:
+  spec:
+    url: https://birdmusic.cc/2026/12/05/orca-bot-antigravity-ide-automation.html
+  state:
+    shortLink: https://link.webring.in.th/3628
 8982511a3f07c1e3059e780a41ace33a:bluesky:
   spec:
     title: End-to-End Test คืออะไร และทำด้วย Cypress ยังไง [poolsawat.com]
