@@ -14096,6 +14096,32 @@
     url: https://dt.in.th/ManagingKnowledgePublicly
   state:
     shortLink: https://link.webring.in.th/2771
+3c76cf9274a16bcd02782316d2041ea1:bluesky:
+  spec:
+    title: In-place postgres upgrade with CloudNativePG [karnwong.me]
+    url: https://karnwong.me/posts/2026/12/in-place-postgres-upgrade-with-cloudnativepg/
+  state:
+    cid: bafyreibn3rachlqawxzdgye6ntgh5e7rutrtomnt4vgwwevilie7trmfy4
+    uri: at://did:plc:ecwx33hml33k454othdgdg5i/app.bsky.feed.post/3n4apn7kgxu27
+3c76cf9274a16bcd02782316d2041ea1:facebook:
+  spec:
+    title: In-place postgres upgrade with CloudNativePG [karnwong.me]
+    url: https://karnwong.me/posts/2026/12/in-place-postgres-upgrade-with-cloudnativepg/
+  state:
+    id: '100746876247412_1159571373698770'
+    url: https://www.facebook.com/100683012920950/posts/1159571373698770
+3c76cf9274a16bcd02782316d2041ea1:mastodon:
+  spec:
+    title: In-place postgres upgrade with CloudNativePG [karnwong.me]
+    url: https://karnwong.me/posts/2026/12/in-place-postgres-upgrade-with-cloudnativepg/
+  state:
+    id: '117757138737431623'
+    url: https://mastodon.in.th/@webring/117757138737431623
+3c76cf9274a16bcd02782316d2041ea1:shorturl:
+  spec:
+    url: https://karnwong.me/posts/2026/12/in-place-postgres-upgrade-with-cloudnativepg/
+  state:
+    shortLink: https://link.webring.in.th/3630
 3ca712d57af0869fde01f356de02f3f1:facebook:
   spec:
     title: แนวคิดการสร้างระบบ Ranking ของ Reddit [somkiat.cc]
