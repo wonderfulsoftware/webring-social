@@ -36553,6 +36553,32 @@
     url: https://www.mikkipastel.com/what-about-tool-program-for-developer-work/
   state:
     shortLink: https://link.webring.in.th/2635
+99cb233b8507b3841590d235ce3b08e7:bluesky:
+  spec:
+    title: คู่มือเอาชีวิตรอดในโลกของ Codewars [xiengperm.dev]
+    url: https://xiengperm.dev/posts/codewars-problem-solving-zero-to-hero-th/
+  state:
+    cid: bafyreih2tvh6onskgjpvd7jhntf6lsbstc5nokvhpyyateqjk3py6x4mr4
+    uri: at://did:plc:ecwx33hml33k454othdgdg5i/app.bsky.feed.post/3n4dfwrbcvc26
+99cb233b8507b3841590d235ce3b08e7:facebook:
+  spec:
+    title: คู่มือเอาชีวิตรอดในโลกของ Codewars [xiengperm.dev]
+    url: https://xiengperm.dev/posts/codewars-problem-solving-zero-to-hero-th/
+  state:
+    id: '100746876247412_1160743240248250'
+    url: https://www.facebook.com/100683012920950/posts/1160743240248250
+99cb233b8507b3841590d235ce3b08e7:mastodon:
+  spec:
+    title: คู่มือเอาชีวิตรอดในโลกของ Codewars [xiengperm.dev]
+    url: https://xiengperm.dev/posts/codewars-problem-solving-zero-to-hero-th/
+  state:
+    id: '117763211570117370'
+    url: https://mastodon.in.th/@webring/117763211570117370
+99cb233b8507b3841590d235ce3b08e7:shorturl:
+  spec:
+    url: https://xiengperm.dev/posts/codewars-problem-solving-zero-to-hero-th/
+  state:
+    shortLink: https://link.webring.in.th/3631
 99d74b414e9299d518db042f720476a7:bluesky:
   spec:
     title: สวัสดี Spring Boot 4.0.0 [somkiat.cc]
