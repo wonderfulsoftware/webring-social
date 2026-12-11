@@ -46790,6 +46790,32 @@ c61f556811d24860e7a0b033c789f726:shorturl:
     url: https://www.somkiat.cc/database-migration-with-atlas-go/
   state:
     shortLink: https://webring.page.link/Kxsi
+c6278dc8829bc66cf5fa57b084569c13:bluesky:
+  spec:
+    title: 'Grok Bot: The Finished AI Assistant [jitrak.dev]'
+    url: https://jitrak.dev/posts/post-48-grok-bot-the-finished-ai-assistant/
+  state:
+    cid: bafyreiekulsq7aeko7kjuzw547q2ufnnve4cqypoh6f2raj74zwr43crxe
+    uri: at://did:plc:ecwx33hml33k454othdgdg5i/app.bsky.feed.post/3n4g2xmmr3j22
+c6278dc8829bc66cf5fa57b084569c13:facebook:
+  spec:
+    title: 'Grok Bot: The Finished AI Assistant [jitrak.dev]'
+    url: https://jitrak.dev/posts/post-48-grok-bot-the-finished-ai-assistant/
+  state:
+    id: '100746876247412_1161910256798215'
+    url: https://www.facebook.com/100683012920950/posts/1161910256798215
+c6278dc8829bc66cf5fa57b084569c13:mastodon:
+  spec:
+    title: 'Grok Bot: The Finished AI Assistant [jitrak.dev]'
+    url: https://jitrak.dev/posts/post-48-grok-bot-the-finished-ai-assistant/
+  state:
+    id: '117769194742253346'
+    url: https://mastodon.in.th/@webring/117769194742253346
+c6278dc8829bc66cf5fa57b084569c13:shorturl:
+  spec:
+    url: https://jitrak.dev/posts/post-48-grok-bot-the-finished-ai-assistant/
+  state:
+    shortLink: https://link.webring.in.th/3632
 c6297aea9ca5b4b36a5b7c8ed1569cc6:facebook:
   spec:
     title: Spark on Kubernetes [karnwong.me]
