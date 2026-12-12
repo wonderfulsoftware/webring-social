@@ -34658,6 +34658,32 @@
     url: https://kajame.xyz/blog/learning-typescript-02
   state:
     shortLink: https://webring.page.link/5AUZ
+9177cbf67d60933ad9b8406b56f5c603:bluesky:
+  spec:
+    title: Jenkins with Microsoft 365 Mail [debuggingsoft.com]
+    url: https://naiwaen.debuggingsoft.com/2026/12/jenkins-with-microsoft-365-mail/
+  state:
+    cid: bafyreifk5aqfjib64t3uastjxq2qp25fno35gwt6hposy3d5hlstnwowdu
+    uri: at://did:plc:ecwx33hml33k454othdgdg5i/app.bsky.feed.post/3n4ih24kx3322
+9177cbf67d60933ad9b8406b56f5c603:facebook:
+  spec:
+    title: Jenkins with Microsoft 365 Mail [debuggingsoft.com]
+    url: https://naiwaen.debuggingsoft.com/2026/12/jenkins-with-microsoft-365-mail/
+  state:
+    id: '100746876247412_1162957956693445'
+    url: https://www.facebook.com/100683012920950/posts/1162957956693445
+9177cbf67d60933ad9b8406b56f5c603:mastodon:
+  spec:
+    title: Jenkins with Microsoft 365 Mail [debuggingsoft.com]
+    url: https://naiwaen.debuggingsoft.com/2026/12/jenkins-with-microsoft-365-mail/
+  state:
+    id: '117774548002258863'
+    url: https://mastodon.in.th/@webring/117774548002258863
+9177cbf67d60933ad9b8406b56f5c603:shorturl:
+  spec:
+    url: https://naiwaen.debuggingsoft.com/2026/12/jenkins-with-microsoft-365-mail/
+  state:
+    shortLink: https://link.webring.in.th/3633
 9186dd8522b73f1ce772ea1df008be22:facebook:
   spec:
     title: ลองใช้งาน Ophiuchi สำหรับสร้าง SSL for localhost [somkiat.cc]
