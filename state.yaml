@@ -42572,6 +42572,32 @@ b293e511e96e4e3779364d4a2cb01d59:shorturl:
     url: https://www.somkiat.cc/poc-jev-with-playwright-mcp/
   state:
     shortLink: https://link.webring.in.th/3476
+b2a1224481eb3f5b3687d9abd13310a9:bluesky:
+  spec:
+    title: Apparently you can use SIG's agent-sandbox for ephemeral VMs [karnwong.me]
+    url: https://karnwong.me/posts/2026/12/apparently-you-can-use-sigs-agent-sandbox-for-ephemeral-vms/
+  state:
+    cid: bafyreigzi34lfgb25vuqomeoto4sdgebanb5vlyqe2srjbjmvtnqk4jg5u
+    uri: at://did:plc:ecwx33hml33k454othdgdg5i/app.bsky.feed.post/3n4kv7amy5f2p
+b2a1224481eb3f5b3687d9abd13310a9:facebook:
+  spec:
+    title: Apparently you can use SIG's agent-sandbox for ephemeral VMs [karnwong.me]
+    url: https://karnwong.me/posts/2026/12/apparently-you-can-use-sigs-agent-sandbox-for-ephemeral-vms/
+  state:
+    id: '100746876247412_1164044053251502'
+    url: https://www.facebook.com/100683012920950/posts/1164044053251502
+b2a1224481eb3f5b3687d9abd13310a9:mastodon:
+  spec:
+    title: Apparently you can use SIG's agent-sandbox for ephemeral VMs [karnwong.me]
+    url: https://karnwong.me/posts/2026/12/apparently-you-can-use-sigs-agent-sandbox-for-ephemeral-vms/
+  state:
+    id: '117780048023226687'
+    url: https://mastodon.in.th/@webring/117780048023226687
+b2a1224481eb3f5b3687d9abd13310a9:shorturl:
+  spec:
+    url: https://karnwong.me/posts/2026/12/apparently-you-can-use-sigs-agent-sandbox-for-ephemeral-vms/
+  state:
+    shortLink: https://link.webring.in.th/3634
 b2ac2f69003be47f1f65dbacbf466a90:bluesky:
   spec:
     title: 'จดๆจาก Claude Thailand Community Meetup 3: Real Business Use Case [debuggingsoft.com]'
