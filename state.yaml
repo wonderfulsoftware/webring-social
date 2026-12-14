@@ -52624,6 +52624,32 @@ df8410f883c7ac923034373e051e724c:shorturl:
     url: https://www.somkiat.cc/hello-bob/
   state:
     shortLink: https://link.webring.in.th/3304
+e01c67d9f893734991c2cfff74b185b0:bluesky:
+  spec:
+    title: 'Inthanon 20: Chiangmai Thailand by UTMB [tantatorn.xyz]'
+    url: https://tantatorn.xyz/posts/utmb-inthanon/
+  state:
+    cid: bafyreih3knsprkumeqjv772qdskiweelbmbw23fb6jom6krorusxzoyvhy
+    uri: at://did:plc:ecwx33hml33k454othdgdg5i/app.bsky.feed.post/3n4nkcikmpg2g
+e01c67d9f893734991c2cfff74b185b0:facebook:
+  spec:
+    title: 'Inthanon 20: Chiangmai Thailand by UTMB [tantatorn.xyz]'
+    url: https://tantatorn.xyz/posts/utmb-inthanon/
+  state:
+    id: '100746876247412_1165187636470477'
+    url: https://www.facebook.com/100683012920950/posts/1165187636470477
+e01c67d9f893734991c2cfff74b185b0:mastodon:
+  spec:
+    title: 'Inthanon 20: Chiangmai Thailand by UTMB [tantatorn.xyz]'
+    url: https://tantatorn.xyz/posts/utmb-inthanon/
+  state:
+    id: '117786036726023716'
+    url: https://mastodon.in.th/@webring/117786036726023716
+e01c67d9f893734991c2cfff74b185b0:shorturl:
+  spec:
+    url: https://tantatorn.xyz/posts/utmb-inthanon/
+  state:
+    shortLink: https://link.webring.in.th/3635
 e08457a1c5a5d979ca09f237ef07a091:bluesky:
   spec:
     title: บันทึกแนวทางการทดสอบ AWS Serverless app [somkiat.cc]
