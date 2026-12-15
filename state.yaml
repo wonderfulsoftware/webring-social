@@ -22500,6 +22500,32 @@
     url: https://www.somkiat.cc/hello-ell/
   state:
     shortLink: https://link.webring.in.th/2133
+60429c9afd7d00a3cdb73e9f91ba3b36:bluesky:
+  spec:
+    title: 2026 [llun.me]
+    url: https://www.llun.me/posts/2026-12-12-2026
+  state:
+    cid: bafyreihbqhzjp7sihxeskqj3babpwtts73jmdfdyqn7abik2yz2jsdxlzi
+    uri: at://did:plc:ecwx33hml33k454othdgdg5i/app.bsky.feed.post/3n4qir3z2dw2v
+60429c9afd7d00a3cdb73e9f91ba3b36:facebook:
+  spec:
+    title: 2026 [llun.me]
+    url: https://www.llun.me/posts/2026-12-12-2026
+  state:
+    id: '100746876247412_1166446849677889'
+    url: https://www.facebook.com/100683012920950/posts/1166446849677889
+60429c9afd7d00a3cdb73e9f91ba3b36:mastodon:
+  spec:
+    title: 2026 [llun.me]
+    url: https://www.llun.me/posts/2026-12-12-2026
+  state:
+    id: '117792683442685408'
+    url: https://mastodon.in.th/@webring/117792683442685408
+60429c9afd7d00a3cdb73e9f91ba3b36:shorturl:
+  spec:
+    url: https://www.llun.me/posts/2026-12-12-2026
+  state:
+    shortLink: https://link.webring.in.th/3636
 604ad30663fbb8e2104c6f38ba4e63e4:facebook:
   spec:
     title: บันทึกเรื่อง Architecture ของระบบ Twitch [somkiat.cc]
