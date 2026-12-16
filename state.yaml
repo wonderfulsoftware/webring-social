@@ -24842,6 +24842,32 @@
     url: https://jitrak.dev/posts/post-23-commit-github-with-signature-verification-with-keybase/
   state:
     shortLink: https://webring.page.link/1Xfy
+699579a13e3dd3a517ab4059a66be92d:bluesky:
+  spec:
+    title: สั่งงาน Google Antigravity แบบรีโมทยังไง แบบไม่ต้องพึ่งแอพอื่น? [mikkipastel.com]
+    url: https://www.mikkipastel.com/google-antigravity-remote-control/
+  state:
+    cid: bafyreicluiu6kddokgqoq2ot2qn3kfoxrsslrzy3rsjc6aqkvhr555g24q
+    uri: at://did:plc:ecwx33hml33k454othdgdg5i/app.bsky.feed.post/3n4sz6bzjex27
+699579a13e3dd3a517ab4059a66be92d:facebook:
+  spec:
+    title: สั่งงาน Google Antigravity แบบรีโมทยังไง แบบไม่ต้องพึ่งแอพอื่น? [mikkipastel.com]
+    url: https://www.mikkipastel.com/google-antigravity-remote-control/
+  state:
+    id: '100746876247412_1167513416237899'
+    url: https://www.facebook.com/100683012920950/posts/1167513416237899
+699579a13e3dd3a517ab4059a66be92d:mastodon:
+  spec:
+    title: สั่งงาน Google Antigravity แบบรีโมทยังไง แบบไม่ต้องพึ่งแอพอื่น? [mikkipastel.com]
+    url: https://www.mikkipastel.com/google-antigravity-remote-control/
+  state:
+    id: '117798342063795393'
+    url: https://mastodon.in.th/@webring/117798342063795393
+699579a13e3dd3a517ab4059a66be92d:shorturl:
+  spec:
+    url: https://www.mikkipastel.com/google-antigravity-remote-control/
+  state:
+    shortLink: https://link.webring.in.th/3638
 69dbd0cd4542c123437d4e40c75ad1f2:bluesky:
   spec:
     title: เทคนิค Scale ระบบ Backend ให้รองรับผู้ใช้หลักแสน [poolsawat.com]
