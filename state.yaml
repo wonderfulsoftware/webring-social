@@ -49105,6 +49105,32 @@ ceb7302711fc3fdb135809f4779c5431:shorturl:
     url: https://www.somkiat.cc/what-postman-flow/
   state:
     shortLink: https://webring.page.link/DD8e
+cef98a0cfe715f8efb2cad2bfe9ee6ec:bluesky:
+  spec:
+    title: 'จดจาก Quant Bootcamp 26: AI for Factor Model [debuggingsoft.com]'
+    url: https://naiwaen.debuggingsoft.com/2026/12/quant-bootcamp-26-ai-for-factor-model/
+  state:
+    cid: bafyreif5xgr6tcj7pasvvm63qgeqdei2oby6i6odfbuajlhgqekssxhfry
+    uri: at://did:plc:ecwx33hml33k454othdgdg5i/app.bsky.feed.post/3n4s4fnafgh27
+cef98a0cfe715f8efb2cad2bfe9ee6ec:facebook:
+  spec:
+    title: 'จดจาก Quant Bootcamp 26: AI for Factor Model [debuggingsoft.com]'
+    url: https://naiwaen.debuggingsoft.com/2026/12/quant-bootcamp-26-ai-for-factor-model/
+  state:
+    id: '100746876247412_1167111176278123'
+    url: https://www.facebook.com/100683012920950/posts/1167111176278123
+cef98a0cfe715f8efb2cad2bfe9ee6ec:mastodon:
+  spec:
+    title: 'จดจาก Quant Bootcamp 26: AI for Factor Model [debuggingsoft.com]'
+    url: https://naiwaen.debuggingsoft.com/2026/12/quant-bootcamp-26-ai-for-factor-model/
+  state:
+    id: '117796317451917699'
+    url: https://mastodon.in.th/@webring/117796317451917699
+cef98a0cfe715f8efb2cad2bfe9ee6ec:shorturl:
+  spec:
+    url: https://naiwaen.debuggingsoft.com/2026/12/quant-bootcamp-26-ai-for-factor-model/
+  state:
+    shortLink: https://link.webring.in.th/3637
 cf004268c1f804efce2054d967803f66:facebook:
   spec:
     title: DevX starts at your local machine [karnwong.me]
