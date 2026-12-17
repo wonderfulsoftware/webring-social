@@ -1915,6 +1915,32 @@
     url: https://naiwaen.debuggingsoft.com/2025/02/cr-starbucks-cranberry-walnut-bun/
   state:
     shortLink: https://link.webring.in.th/2430
+08652ae549a3b8c9cb4bf9b702a7707c:bluesky:
+  spec:
+    title: Using kigou to make AI responses easier to scan [dt.in.th]
+    url: https://dt.in.th/Kigou
+  state:
+    cid: bafyreic5sdqmnuescq45uuolkwho2xobslkq3qe2xxsvkdgcs46wp52tkq
+    uri: at://did:plc:ecwx33hml33k454othdgdg5i/app.bsky.feed.post/3n4u4vuqndx2o
+08652ae549a3b8c9cb4bf9b702a7707c:facebook:
+  spec:
+    title: Using kigou to make AI responses easier to scan [dt.in.th]
+    url: https://dt.in.th/Kigou
+  state:
+    id: '100746876247412_1167929976196243'
+    url: https://www.facebook.com/100683012920950/posts/1167929976196243
+08652ae549a3b8c9cb4bf9b702a7707c:mastodon:
+  spec:
+    title: Using kigou to make AI responses easier to scan [dt.in.th]
+    url: https://dt.in.th/Kigou
+  state:
+    id: '117800856747904823'
+    url: https://mastodon.in.th/@webring/117800856747904823
+08652ae549a3b8c9cb4bf9b702a7707c:shorturl:
+  spec:
+    url: https://dt.in.th/Kigou
+  state:
+    shortLink: https://link.webring.in.th/3639
 08680d51a0c8e8bfacfc340cb942434b:bluesky:
   spec:
     title: 'Bridging the Gap: Giving Your Text-Only AI "Eyes" with macOS Vision Framework and Swift [kusumotolab.com]'
