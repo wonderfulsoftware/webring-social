@@ -4070,6 +4070,32 @@
     url: https://mymoneytoolkit.app/posts/retirement-web
   state:
     shortLink: https://link.webring.in.th/2795
+114a533086fe8de43b75fe8b5c1b1237:bluesky:
+  spec:
+    title: Linux Distro does matter for software development [karnwong.me]
+    url: https://karnwong.me/posts/2026/12/linux-distro-does-matter-for-software-development/
+  state:
+    cid: bafyreicqbnotfe747i4e6ggess5pq6xcfjdsiqok7jntehtxiyr3ak7bs4
+    uri: at://did:plc:ecwx33hml33k454othdgdg5i/app.bsky.feed.post/3n4uyzeu3d72h
+114a533086fe8de43b75fe8b5c1b1237:facebook:
+  spec:
+    title: Linux Distro does matter for software development [karnwong.me]
+    url: https://karnwong.me/posts/2026/12/linux-distro-does-matter-for-software-development/
+  state:
+    id: '100746876247412_1168340512821856'
+    url: https://www.facebook.com/100683012920950/posts/1168340512821856
+114a533086fe8de43b75fe8b5c1b1237:mastodon:
+  spec:
+    title: Linux Distro does matter for software development [karnwong.me]
+    url: https://karnwong.me/posts/2026/12/linux-distro-does-matter-for-software-development/
+  state:
+    id: '117802834875014618'
+    url: https://mastodon.in.th/@webring/117802834875014618
+114a533086fe8de43b75fe8b5c1b1237:shorturl:
+  spec:
+    url: https://karnwong.me/posts/2026/12/linux-distro-does-matter-for-software-development/
+  state:
+    shortLink: https://link.webring.in.th/3640
 11609b59a6ecfc811fea9ec441c0daf9:bluesky:
   spec:
     title: 'The New SDLC with Vibe Coding : เมื่อ AI ย้ายคอขวดจาก Code ไปที่ Intent [myifew.com]'
