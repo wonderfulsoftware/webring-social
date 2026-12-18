@@ -22945,6 +22945,32 @@
     url: https://jitrak.dev/posts/post-21-npm-package-for-write-jest-easy/
   state:
     shortLink: https://webring.page.link/faL6
+618061809cbb9429e4df88ea48129e5a:bluesky:
+  spec:
+    title: 'จดจาก Quant Bootcamp 26: Intro to Quant research and Options Strategies [debuggingsoft.com]'
+    url: https://naiwaen.debuggingsoft.com/2026/12/quant-bootcamp-26-intro-to-quant-research-and-options-strategies/
+  state:
+    cid: bafyreibhyvu3fwh6eabx2eiopldi3fb2ixcjb45brui2oh4mfzwaj6v6dq
+    uri: at://did:plc:ecwx33hml33k454othdgdg5i/app.bsky.feed.post/3n4xil5f27z2g
+618061809cbb9429e4df88ea48129e5a:facebook:
+  spec:
+    title: 'จดจาก Quant Bootcamp 26: Intro to Quant research and Options Strategies [debuggingsoft.com]'
+    url: https://naiwaen.debuggingsoft.com/2026/12/quant-bootcamp-26-intro-to-quant-research-and-options-strategies/
+  state:
+    id: '100746876247412_1169357676053473'
+    url: https://www.facebook.com/100683012920950/posts/1169357676053473
+618061809cbb9429e4df88ea48129e5a:mastodon:
+  spec:
+    title: 'จดจาก Quant Bootcamp 26: Intro to Quant research and Options Strategies [debuggingsoft.com]'
+    url: https://naiwaen.debuggingsoft.com/2026/12/quant-bootcamp-26-intro-to-quant-research-and-options-strategies/
+  state:
+    id: '117808433034080578'
+    url: https://mastodon.in.th/@webring/117808433034080578
+618061809cbb9429e4df88ea48129e5a:shorturl:
+  spec:
+    url: https://naiwaen.debuggingsoft.com/2026/12/quant-bootcamp-26-intro-to-quant-research-and-options-strategies/
+  state:
+    shortLink: https://link.webring.in.th/3642
 61afab7f10205c90f8caf3327e90a9ee:bluesky:
   spec:
     title: Executing NW.js games under CrossOver [rayriffy.com]
