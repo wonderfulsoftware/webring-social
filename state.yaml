@@ -8676,6 +8676,32 @@
     url: https://mymoneytoolkit.app/posts/planner-template
   state:
     shortLink: https://link.webring.in.th/3460
+24a5b182d725a264125c2f2a9f41caf2:bluesky:
+  spec:
+    title: สันหนอกวัว ต้องเผื่อแรงให้ทางกลับด้วย [myifew.com]
+    url: https://myifew.com/8736/%e0%b8%aa%e0%b8%b1%e0%b8%99%e0%b8%ab%e0%b8%99%e0%b8%ad%e0%b8%81%e0%b8%a7%e0%b8%b1%e0%b8%a7-%e0%b8%95%e0%b9%89%e0%b8%ad%e0%b8%87%e0%b9%80%e0%b8%9c%e0%b8%b7%e0%b9%88%e0%b8%ad%e0%b9%81%e0%b8%a3%e0%b8%87/
+  state:
+    cid: bafyreif4vxyr7ktjvuavn5inxxnzoaqxan6cbx3wby2ijqah7b7i3vdp5i
+    uri: at://did:plc:ecwx33hml33k454othdgdg5i/app.bsky.feed.post/3n4wn3uwfpf2b
+24a5b182d725a264125c2f2a9f41caf2:facebook:
+  spec:
+    title: สันหนอกวัว ต้องเผื่อแรงให้ทางกลับด้วย [myifew.com]
+    url: https://myifew.com/8736/%e0%b8%aa%e0%b8%b1%e0%b8%99%e0%b8%ab%e0%b8%99%e0%b8%ad%e0%b8%81%e0%b8%a7%e0%b8%b1%e0%b8%a7-%e0%b8%95%e0%b9%89%e0%b8%ad%e0%b8%87%e0%b9%80%e0%b8%9c%e0%b8%b7%e0%b9%88%e0%b8%ad%e0%b9%81%e0%b8%a3%e0%b8%87/
+  state:
+    id: '100746876247412_1168944136094827'
+    url: https://www.facebook.com/100683012920950/posts/1168944136094827
+24a5b182d725a264125c2f2a9f41caf2:mastodon:
+  spec:
+    title: สันหนอกวัว ต้องเผื่อแรงให้ทางกลับด้วย [myifew.com]
+    url: https://myifew.com/8736/%e0%b8%aa%e0%b8%b1%e0%b8%99%e0%b8%ab%e0%b8%99%e0%b8%ad%e0%b8%81%e0%b8%a7%e0%b8%b1%e0%b8%a7-%e0%b8%95%e0%b9%89%e0%b8%ad%e0%b8%87%e0%b9%80%e0%b8%9c%e0%b8%b7%e0%b9%88%e0%b8%ad%e0%b9%81%e0%b8%a3%e0%b8%87/
+  state:
+    id: '117806499215113828'
+    url: https://mastodon.in.th/@webring/117806499215113828
+24a5b182d725a264125c2f2a9f41caf2:shorturl:
+  spec:
+    url: https://myifew.com/8736/%e0%b8%aa%e0%b8%b1%e0%b8%99%e0%b8%ab%e0%b8%99%e0%b8%ad%e0%b8%81%e0%b8%a7%e0%b8%b1%e0%b8%a7-%e0%b8%95%e0%b9%89%e0%b8%ad%e0%b8%87%e0%b9%80%e0%b8%9c%e0%b8%b7%e0%b9%88%e0%b8%ad%e0%b9%81%e0%b8%a3%e0%b8%87/
+  state:
+    shortLink: https://link.webring.in.th/3641
 24b6e23bfd440e4c004a04e8d2eda837:bluesky:
   spec:
     title: แหล่งความชุดเครื่องมือต่าง ๆ สำหรับ Postgres (Postgres Is Enough) [somkiat.cc]
