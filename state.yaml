@@ -28719,6 +28719,32 @@
     url: https://dt.in.th/MMLPlayer
   state:
     shortLink: https://link.webring.in.th/2861
+79b8cb052d1f372f6545fd1844aecced:bluesky:
+  spec:
+    title: ทำ semantic search บนเครื่องในแอป Tauri กับ Rust ยังไง? ทำไม threshold เดียวถึงไม่พอ [creaml4tt3.me]
+    url: https://creaml4tt3.me/blogs/on-device-semantic-search-tauri-rust-thoth
+  state:
+    cid: bafyreif5qcyrnl5573pyopcv7rwotctzkvcqyhrekphoqt34snoyd5axje
+    uri: at://did:plc:ecwx33hml33k454othdgdg5i/app.bsky.feed.post/3n4z4uoxjmf27
+79b8cb052d1f372f6545fd1844aecced:facebook:
+  spec:
+    title: ทำ semantic search บนเครื่องในแอป Tauri กับ Rust ยังไง? ทำไม threshold เดียวถึงไม่พอ [creaml4tt3.me]
+    url: https://creaml4tt3.me/blogs/on-device-semantic-search-tauri-rust-thoth
+  state:
+    id: '100746876247412_1169988165990424'
+    url: https://www.facebook.com/100683012920950/posts/1169988165990424
+79b8cb052d1f372f6545fd1844aecced:mastodon:
+  spec:
+    title: ทำ semantic search บนเครื่องในแอป Tauri กับ Rust ยังไง? ทำไม threshold เดียวถึงไม่พอ [creaml4tt3.me]
+    url: https://creaml4tt3.me/blogs/on-device-semantic-search-tauri-rust-thoth
+  state:
+    id: '117812112902388765'
+    url: https://mastodon.in.th/@webring/117812112902388765
+79b8cb052d1f372f6545fd1844aecced:shorturl:
+  spec:
+    url: https://creaml4tt3.me/blogs/on-device-semantic-search-tauri-rust-thoth
+  state:
+    shortLink: https://link.webring.in.th/3643
 79bd23cd4fa887c2dc51700b8a3e63bb:facebook:
   spec:
     title: มาลองเขียน comment รูปแบบ Markdown ใน Java 23 กัน [somkiat.cc]
