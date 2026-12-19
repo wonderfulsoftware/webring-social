@@ -31035,6 +31035,32 @@
     url: https://natdanai.me/tohoku-japan/
   state:
     shortLink: https://webring.page.link/1WYq
+8281c2ccb880e899d56a0d9d214438ff:bluesky:
+  spec:
+    title: ทาง Anthropic ได้ปล่อย SDK สำหรับภาษา Rust ออกมาแล้ว [somkiat.cc]
+    url: https://www.somkiat.cc/hello-anthropic-sdk-for-rust/
+  state:
+    cid: bafyreigiqiepsledqkn43yoiqif77z3c73r2pig2d6i546l64tulz626fe
+    uri: at://did:plc:ecwx33hml33k454othdgdg5i/app.bsky.feed.post/3n526veubmi2f
+8281c2ccb880e899d56a0d9d214438ff:facebook:
+  spec:
+    title: ทาง Anthropic ได้ปล่อย SDK สำหรับภาษา Rust ออกมาแล้ว [somkiat.cc]
+    url: https://www.somkiat.cc/hello-anthropic-sdk-for-rust/
+  state:
+    id: '100746876247412_1170474319275142'
+    url: https://www.facebook.com/100683012920950/posts/1170474319275142
+8281c2ccb880e899d56a0d9d214438ff:mastodon:
+  spec:
+    title: ทาง Anthropic ได้ปล่อย SDK สำหรับภาษา Rust ออกมาแล้ว [somkiat.cc]
+    url: https://www.somkiat.cc/hello-anthropic-sdk-for-rust/
+  state:
+    id: '117814507149355413'
+    url: https://mastodon.in.th/@webring/117814507149355413
+8281c2ccb880e899d56a0d9d214438ff:shorturl:
+  spec:
+    url: https://www.somkiat.cc/hello-anthropic-sdk-for-rust/
+  state:
+    shortLink: https://link.webring.in.th/3645
 8281c3b0e686c24049403836502bded8:facebook:
   spec:
     title: AWS Graviton ทักครับ 👋 [pepo.dev]
