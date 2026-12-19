@@ -53284,6 +53284,32 @@ e1ae883c5a0564449cbc55103b25f6e6:shorturl:
     url: https://myifew.com/7671/markha-valley-trek-ladakh-%e0%b8%84%e0%b8%b9%e0%b9%88%e0%b8%a1%e0%b8%b7%e0%b8%ad%e0%b9%80%e0%b8%94%e0%b8%b4%e0%b8%99%e0%b8%9b%e0%b9%88%e0%b8%b2%e0%b8%ab%e0%b8%b1%e0%b8%a7%e0%b9%83%e0%b8%88%e0%b9%81/
   state:
     shortLink: https://link.webring.in.th/3240
+e1b1ade2b73b45b404918df9beb4279b:bluesky:
+  spec:
+    title: 'Scenic Marathon Nakhon Phanom 2026: A Half Marathon Journey [yothinix.com]'
+    url: https://yothinix.com/scenic-marathon-nakhon-phanom-2026/
+  state:
+    cid: bafyreihzidcrxmjtr57p4hdrb3rw4ucvcpudrt2kiunntperuo25dttzvy
+    uri: at://did:plc:ecwx33hml33k454othdgdg5i/app.bsky.feed.post/3n4zqyvnp3g2i
+e1b1ade2b73b45b404918df9beb4279b:facebook:
+  spec:
+    title: 'Scenic Marathon Nakhon Phanom 2026: A Half Marathon Journey [yothinix.com]'
+    url: https://yothinix.com/scenic-marathon-nakhon-phanom-2026/
+  state:
+    id: '100746876247412_1170272882628619'
+    url: https://www.facebook.com/100683012920950/posts/1170272882628619
+e1b1ade2b73b45b404918df9beb4279b:mastodon:
+  spec:
+    title: 'Scenic Marathon Nakhon Phanom 2026: A Half Marathon Journey [yothinix.com]'
+    url: https://yothinix.com/scenic-marathon-nakhon-phanom-2026/
+  state:
+    id: '117813529702035534'
+    url: https://mastodon.in.th/@webring/117813529702035534
+e1b1ade2b73b45b404918df9beb4279b:shorturl:
+  spec:
+    url: https://yothinix.com/scenic-marathon-nakhon-phanom-2026/
+  state:
+    shortLink: https://link.webring.in.th/3644
 e1ffa1880fe2ea93e69ee71c0a82e8df:bluesky:
   spec:
     title: Build ik_llama.cpp with AVX512 on Windows [debuggingsoft.com]
