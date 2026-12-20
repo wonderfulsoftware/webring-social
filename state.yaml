@@ -43599,6 +43599,32 @@ b69152cda0d7066f5f0c06d7cfd45483:shorturl:
     url: https://nutchanon.org/blog/until-we-reach-shared-understanding
   state:
     shortLink: https://link.webring.in.th/3126
+b69b230b4e45a2036f928d809ef38558:bluesky:
+  spec:
+    title: จดๆจาก Global AI Nights – Bangkok [debuggingsoft.com]
+    url: https://naiwaen.debuggingsoft.com/2026/12/recap-global-ai-nights-bangkok/
+  state:
+    cid: bafyreictyh3y4clwmrfu2wsgwzi64s2knycoi3intjzavf4ymhavo3pmyq
+    uri: at://did:plc:ecwx33hml33k454othdgdg5i/app.bsky.feed.post/3n54pyfocrt2h
+b69b230b4e45a2036f928d809ef38558:facebook:
+  spec:
+    title: จดๆจาก Global AI Nights – Bangkok [debuggingsoft.com]
+    url: https://naiwaen.debuggingsoft.com/2026/12/recap-global-ai-nights-bangkok/
+  state:
+    id: '100746876247412_1171511259171448'
+    url: https://www.facebook.com/100683012920950/posts/1171511259171448
+b69b230b4e45a2036f928d809ef38558:mastodon:
+  spec:
+    title: จดๆจาก Global AI Nights – Bangkok [debuggingsoft.com]
+    url: https://naiwaen.debuggingsoft.com/2026/12/recap-global-ai-nights-bangkok/
+  state:
+    id: '117820213816681730'
+    url: https://mastodon.in.th/@webring/117820213816681730
+b69b230b4e45a2036f928d809ef38558:shorturl:
+  spec:
+    url: https://naiwaen.debuggingsoft.com/2026/12/recap-global-ai-nights-bangkok/
+  state:
+    shortLink: https://link.webring.in.th/3648
 b71c31d6cf2f3140afbadec32ec7e4ad:bluesky:
   spec:
     title: 'Weekend Hack: ลองแก้ Bottleneck การรีวิว Pull Request ขนาดกลางและใหญ่ [blog.ninprd.com]'
