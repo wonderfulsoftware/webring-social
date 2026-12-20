@@ -38281,6 +38281,32 @@ a05881d3256ddc47df22016c2c07e6c4:shorturl:
     url: https://naiwaen.debuggingsoft.com/2023/12/the-cloud-camp-week13-observability-part2/
   state:
     shortLink: https://webring.page.link/HLnN
+a06f2807f0743b8536aaf62f90ce79a2:bluesky:
+  spec:
+    title: สอนสร้าง video ด้วย Dream Render แบบจับมือทำ [mikkipastel.com]
+    url: https://www.mikkipastel.com/how-to-create-ai-video-dream-render/
+  state:
+    cid: bafyreicivolposmaave3xqp4djhayxqe4iazolq2harx4v37mc7sjb6uy4
+    uri: at://did:plc:ecwx33hml33k454othdgdg5i/app.bsky.feed.post/3n54c22amcb2i
+a06f2807f0743b8536aaf62f90ce79a2:facebook:
+  spec:
+    title: สอนสร้าง video ด้วย Dream Render แบบจับมือทำ [mikkipastel.com]
+    url: https://www.mikkipastel.com/how-to-create-ai-video-dream-render/
+  state:
+    id: '100746876247412_1171308889191685'
+    url: https://www.facebook.com/100683012920950/posts/1171308889191685
+a06f2807f0743b8536aaf62f90ce79a2:mastodon:
+  spec:
+    title: สอนสร้าง video ด้วย Dream Render แบบจับมือทำ [mikkipastel.com]
+    url: https://www.mikkipastel.com/how-to-create-ai-video-dream-render/
+  state:
+    id: '117819232178218393'
+    url: https://mastodon.in.th/@webring/117819232178218393
+a06f2807f0743b8536aaf62f90ce79a2:shorturl:
+  spec:
+    url: https://www.mikkipastel.com/how-to-create-ai-video-dream-render/
+  state:
+    shortLink: https://link.webring.in.th/3647
 a08da8f7b9e6c96514d514a6ed395e0c:facebook:
   spec:
     title: 'Alfresco: Edit in Microsoft Office problem not working [debuggingsoft.com]'
