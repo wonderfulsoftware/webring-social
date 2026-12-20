@@ -29174,6 +29174,32 @@
     url: https://myifew.com/7451/%e0%b8%a7%e0%b8%b1%e0%b8%99%e0%b8%97%e0%b8%b5%e0%b9%88%e0%b8%8a%e0%b8%a1%e0%b8%9e%e0%b8%b9%e0%b9%84%e0%b8%94%e0%b9%89%e0%b8%9a%e0%b9%89%e0%b8%b2%e0%b8%99%e0%b9%83%e0%b8%ab%e0%b8%a1%e0%b9%88/
   state:
     shortLink: https://link.webring.in.th/3087
+7b7ffe510fa2024228fc3eb21e3df1ac:bluesky:
+  spec:
+    title: Sea to Summit Lightweight Dry Bag เบาไว้จัดเป้ แต่ไม่เอาไปจุ่มน้ำ [myifew.com]
+    url: https://myifew.com/8746/sea-to-summit-lightweight-dry-bag-%e0%b9%80%e0%b8%9a%e0%b8%b2%e0%b9%84%e0%b8%a7%e0%b9%89%e0%b8%88%e0%b8%b1%e0%b8%94%e0%b9%80%e0%b8%9b%e0%b9%89-%e0%b9%81%e0%b8%95%e0%b9%88%e0%b9%84%e0%b8%a1%e0%b9%88/
+  state:
+    cid: bafyreicytmljbikixr4sxk4cynqryy6qrvuaourc4hf2eidetcz4iakcku
+    uri: at://did:plc:ecwx33hml33k454othdgdg5i/app.bsky.feed.post/3n53nojhoxk2o
+7b7ffe510fa2024228fc3eb21e3df1ac:facebook:
+  spec:
+    title: Sea to Summit Lightweight Dry Bag เบาไว้จัดเป้ แต่ไม่เอาไปจุ่มน้ำ [myifew.com]
+    url: https://myifew.com/8746/sea-to-summit-lightweight-dry-bag-%e0%b9%80%e0%b8%9a%e0%b8%b2%e0%b9%84%e0%b8%a7%e0%b9%89%e0%b8%88%e0%b8%b1%e0%b8%94%e0%b9%80%e0%b8%9b%e0%b9%89-%e0%b9%81%e0%b8%95%e0%b9%88%e0%b9%84%e0%b8%a1%e0%b9%88/
+  state:
+    id: '100746876247412_1171018749220699'
+    url: https://www.facebook.com/100683012920950/posts/1171018749220699
+7b7ffe510fa2024228fc3eb21e3df1ac:mastodon:
+  spec:
+    title: Sea to Summit Lightweight Dry Bag เบาไว้จัดเป้ แต่ไม่เอาไปจุ่มน้ำ [myifew.com]
+    url: https://myifew.com/8746/sea-to-summit-lightweight-dry-bag-%e0%b9%80%e0%b8%9a%e0%b8%b2%e0%b9%84%e0%b8%a7%e0%b9%89%e0%b8%88%e0%b8%b1%e0%b8%94%e0%b9%80%e0%b8%9b%e0%b9%89-%e0%b9%81%e0%b8%95%e0%b9%88%e0%b9%84%e0%b8%a1%e0%b9%88/
+  state:
+    id: '117817799258211829'
+    url: https://mastodon.in.th/@webring/117817799258211829
+7b7ffe510fa2024228fc3eb21e3df1ac:shorturl:
+  spec:
+    url: https://myifew.com/8746/sea-to-summit-lightweight-dry-bag-%e0%b9%80%e0%b8%9a%e0%b8%b2%e0%b9%84%e0%b8%a7%e0%b9%89%e0%b8%88%e0%b8%b1%e0%b8%94%e0%b9%80%e0%b8%9b%e0%b9%89-%e0%b9%81%e0%b8%95%e0%b9%88%e0%b9%84%e0%b8%a1%e0%b9%88/
+  state:
+    shortLink: https://link.webring.in.th/3646
 7b8d33c0571f46d74d6898f8bbc8e80c:bluesky:
   spec:
     title: 'Back to Basic: Fundamental Data Structure in C# [debuggingsoft.com]'
