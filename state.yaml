@@ -45399,6 +45399,32 @@ be58e3aec3a9a98c2dea8cf7235004f8:shorturl:
     url: https://naiwaen.debuggingsoft.com/2023/12/the-cloud-camp-week12-observability-part1/
   state:
     shortLink: https://webring.page.link/t1mW
+bea9dd36f70652101845e2706f52621b:bluesky:
+  spec:
+    title: AI ทำให้แต่ละคนทำงานเร็วขึ้น แต่ทีมอาจช้าลง [myifew.com]
+    url: https://myifew.com/8750/superteam-with-ai-performance/
+  state:
+    cid: bafyreicqk4ssxmvh4cbfzou5vtf5p7ciigguiavpjurw7q3orz3bsz3zne
+    uri: at://did:plc:ecwx33hml33k454othdgdg5i/app.bsky.feed.post/3n56bmijnpe27
+bea9dd36f70652101845e2706f52621b:facebook:
+  spec:
+    title: AI ทำให้แต่ละคนทำงานเร็วขึ้น แต่ทีมอาจช้าลง [myifew.com]
+    url: https://myifew.com/8750/superteam-with-ai-performance/
+  state:
+    id: '100746876247412_1172064645782776'
+    url: https://www.facebook.com/100683012920950/posts/1172064645782776
+bea9dd36f70652101845e2706f52621b:mastodon:
+  spec:
+    title: AI ทำให้แต่ละคนทำงานเร็วขึ้น แต่ทีมอาจช้าลง [myifew.com]
+    url: https://myifew.com/8750/superteam-with-ai-performance/
+  state:
+    id: '117823705705912656'
+    url: https://mastodon.in.th/@webring/117823705705912656
+bea9dd36f70652101845e2706f52621b:shorturl:
+  spec:
+    url: https://myifew.com/8750/superteam-with-ai-performance/
+  state:
+    shortLink: https://link.webring.in.th/3649
 bed385de443b026dacb8f11ab5ce90fc:bluesky:
   spec:
     title: ลองมาใช้ MSBuild Structured Log Viewer [debuggingsoft.com]
