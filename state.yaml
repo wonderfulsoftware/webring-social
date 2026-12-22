@@ -44826,6 +44826,27 @@ bc3963bbc12dab31d40820a43e83dd1c:shorturl:
     url: https://www.poolsawat.com/reactive-streams-%e0%b8%81%e0%b8%b1%e0%b8%9a-project-reactor-%e0%b8%a5%e0%b8%b6%e0%b8%81-%e0%b9%86/
   state:
     shortLink: https://link.webring.in.th/2735
+bc4d674f4ce7bd9b34b5e99b42d685a8:bluesky:
+  spec:
+    title: '[.NET4.x] Error MSB3323: Unable to find manifest signing certificate in the certificate store [PATH_TO_YOUR_csproj] [debuggingsoft.com]'
+    url: https://naiwaen.debuggingsoft.com/2026/12/net4-x-error-msb3323-unable-to-find-manifest-signing-certificate-in-the-certificate-store-path_to_your_csproj/
+  state:
+    cid: bafyreiawshl56u74v7jr3qyyv2crro2ptw7bpwz3gzgkkzcn2sgduwfr3a
+    uri: at://did:plc:ecwx33hml33k454othdgdg5i/app.bsky.feed.post/3n5bp35iq2x2o
+bc4d674f4ce7bd9b34b5e99b42d685a8:facebook:
+  spec:
+    title: '[.NET4.x] Error MSB3323: Unable to find manifest signing certificate in the certificate store [PATH_TO_YOUR_csproj] [debuggingsoft.com]'
+    url: https://naiwaen.debuggingsoft.com/2026/12/net4-x-error-msb3323-unable-to-find-manifest-signing-certificate-in-the-certificate-store-path_to_your_csproj/
+  state:
+    id: '100746876247412_1173629492292958'
+    url: https://www.facebook.com/100683012920950/posts/1173629492292958
+bc4d674f4ce7bd9b34b5e99b42d685a8:mastodon:
+  spec:
+    title: '[.NET4.x] Error MSB3323: Unable to find manifest signing certificate in the certificate store [PATH_TO_YOUR_csproj] [debuggingsoft.com]'
+    url: https://naiwaen.debuggingsoft.com/2026/12/net4-x-error-msb3323-unable-to-find-manifest-signing-certificate-in-the-certificate-store-path_to_your_csproj/
+  state:
+    id: '117831408375529119'
+    url: https://mastodon.in.th/@webring/117831408375529119
 bc4d674f4ce7bd9b34b5e99b42d685a8:shorturl:
   spec:
     url: https://naiwaen.debuggingsoft.com/2026/12/net4-x-error-msb3323-unable-to-find-manifest-signing-certificate-in-the-certificate-store-path_to_your_csproj/
