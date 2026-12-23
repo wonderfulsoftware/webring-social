@@ -23580,6 +23580,32 @@
     url: https://www.poolsawat.com/golang-grpc-advantages/
   state:
     shortLink: https://webring.page.link/kod8
+642a89a5cd7248d9853839412bd9e964:bluesky:
+  spec:
+    title: ผมถามว่าแน่ใจเหรอ แล้ว AI ก็เปลี่ยนคำตอบ [warongkon.dev]
+    url: https://warongkon.dev/ai-agent-that-pushes-back/
+  state:
+    cid: bafyreihfdk2sbmdo7lla7g6x5tnryyimlua566dp72fxk4a2rijthhmbcm
+    uri: at://did:plc:ecwx33hml33k454othdgdg5i/app.bsky.feed.post/3n5e77w533i2f
+642a89a5cd7248d9853839412bd9e964:facebook:
+  spec:
+    title: ผมถามว่าแน่ใจเหรอ แล้ว AI ก็เปลี่ยนคำตอบ [warongkon.dev]
+    url: https://warongkon.dev/ai-agent-that-pushes-back/
+  state:
+    id: '100746876247412_1174666372189270'
+    url: https://www.facebook.com/100683012920950/posts/1174666372189270
+642a89a5cd7248d9853839412bd9e964:mastodon:
+  spec:
+    title: ผมถามว่าแน่ใจเหรอ แล้ว AI ก็เปลี่ยนคำตอบ [warongkon.dev]
+    url: https://warongkon.dev/ai-agent-that-pushes-back/
+  state:
+    id: '117837048288794101'
+    url: https://mastodon.in.th/@webring/117837048288794101
+642a89a5cd7248d9853839412bd9e964:shorturl:
+  spec:
+    url: https://warongkon.dev/ai-agent-that-pushes-back/
+  state:
+    shortLink: https://link.webring.in.th/3652
 643f1092012d32822aedf4a3a832f962:facebook:
   spec:
     title: นกแอร์เลานจ์ (NokAir Lounge) หมุดหมายที่นั่งรอขึ้นเครื่องใหม่ ที่ไม่ได้มีดีแค่ความสบาย [dmg.st]
