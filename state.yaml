@@ -52479,6 +52479,32 @@ dce3b50304c90fc9b55bd6eca9ba2b21:shorturl:
     url: https://www.somkiat.cc/note-from-use-ai-insoftware-development/
   state:
     shortLink: https://link.webring.in.th/2314
+dcf598bf95002294c2b0567876b85fe7:bluesky:
+  spec:
+    title: บันทึกการอ่านบทความเรื่อง Testing for coding agents [somkiat.cc]
+    url: https://www.somkiat.cc/note-testing-for-coding-agents/
+  state:
+    cid: bafyreicsidqy3lrmajifr6ewryhbrfhsfxtwzixuzhkjjals4sdn7jw2si
+    uri: at://did:plc:ecwx33hml33k454othdgdg5i/app.bsky.feed.post/3n5dasfvrhp2v
+dcf598bf95002294c2b0567876b85fe7:facebook:
+  spec:
+    title: บันทึกการอ่านบทความเรื่อง Testing for coding agents [somkiat.cc]
+    url: https://www.somkiat.cc/note-testing-for-coding-agents/
+  state:
+    id: '100746876247412_1174219208900653'
+    url: https://www.facebook.com/100683012920950/posts/1174219208900653
+dcf598bf95002294c2b0567876b85fe7:mastodon:
+  spec:
+    title: บันทึกการอ่านบทความเรื่อง Testing for coding agents [somkiat.cc]
+    url: https://www.somkiat.cc/note-testing-for-coding-agents/
+  state:
+    id: '117834907655902619'
+    url: https://mastodon.in.th/@webring/117834907655902619
+dcf598bf95002294c2b0567876b85fe7:shorturl:
+  spec:
+    url: https://www.somkiat.cc/note-testing-for-coding-agents/
+  state:
+    shortLink: https://link.webring.in.th/3651
 ddb45815c1b9bab883766bd4e6ed9cf2:bluesky:
   spec:
     title: Update Plan June 2026 [mymoneytoolkit.app]
