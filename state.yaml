@@ -6988,6 +6988,32 @@
     url: https://www.boonsong.dev/pattern-event-driven-architecture-1
   state:
     shortLink: https://webring.page.link/dhgB
+1dd812333a8864e16ba6abcd80d89760:bluesky:
+  spec:
+    title: ผาแง่มหลวง เส้นทางผาสองฤดูที่หนูอยากชวนทำความรู้จัก [myifew.com]
+    url: https://myifew.com/8761/%e0%b8%9c%e0%b8%b2%e0%b9%81%e0%b8%87%e0%b9%88%e0%b8%a1%e0%b8%ab%e0%b8%a5%e0%b8%a7%e0%b8%87-%e0%b9%80%e0%b8%aa%e0%b9%89%e0%b8%99%e0%b8%97%e0%b8%b2%e0%b8%87%e0%b8%9c%e0%b8%b2%e0%b8%aa%e0%b8%ad%e0%b8%87/
+  state:
+    cid: bafyreicvwvy5vguk4zzufo5tjgldzrovehfpafhonchx5i456d6zblktvu
+    uri: at://did:plc:ecwx33hml33k454othdgdg5i/app.bsky.feed.post/3n5goimpeke27
+1dd812333a8864e16ba6abcd80d89760:facebook:
+  spec:
+    title: ผาแง่มหลวง เส้นทางผาสองฤดูที่หนูอยากชวนทำความรู้จัก [myifew.com]
+    url: https://myifew.com/8761/%e0%b8%9c%e0%b8%b2%e0%b9%81%e0%b8%87%e0%b9%88%e0%b8%a1%e0%b8%ab%e0%b8%a5%e0%b8%a7%e0%b8%87-%e0%b9%80%e0%b8%aa%e0%b9%89%e0%b8%99%e0%b8%97%e0%b8%b2%e0%b8%87%e0%b8%9c%e0%b8%b2%e0%b8%aa%e0%b8%ad%e0%b8%87/
+  state:
+    id: '100746876247412_1175685562087351'
+    url: https://www.facebook.com/100683012920950/posts/1175685562087351
+1dd812333a8864e16ba6abcd80d89760:mastodon:
+  spec:
+    title: ผาแง่มหลวง เส้นทางผาสองฤดูที่หนูอยากชวนทำความรู้จัก [myifew.com]
+    url: https://myifew.com/8761/%e0%b8%9c%e0%b8%b2%e0%b9%81%e0%b8%87%e0%b9%88%e0%b8%a1%e0%b8%ab%e0%b8%a5%e0%b8%a7%e0%b8%87-%e0%b9%80%e0%b8%aa%e0%b9%89%e0%b8%99%e0%b8%97%e0%b8%b2%e0%b8%87%e0%b8%9c%e0%b8%b2%e0%b8%aa%e0%b8%ad%e0%b8%87/
+  state:
+    id: '117842626520721925'
+    url: https://mastodon.in.th/@webring/117842626520721925
+1dd812333a8864e16ba6abcd80d89760:shorturl:
+  spec:
+    url: https://myifew.com/8761/%e0%b8%9c%e0%b8%b2%e0%b9%81%e0%b8%87%e0%b9%88%e0%b8%a1%e0%b8%ab%e0%b8%a5%e0%b8%a7%e0%b8%87-%e0%b9%80%e0%b8%aa%e0%b9%89%e0%b8%99%e0%b8%97%e0%b8%b2%e0%b8%87%e0%b8%9c%e0%b8%b2%e0%b8%aa%e0%b8%ad%e0%b8%87/
+  state:
+    shortLink: https://link.webring.in.th/3654
 1deaf5f1ce45555d5d5b5df669872687:bluesky:
   spec:
     title: วัดผล AI Code Reviewer ด้วยการทำ Evaluation แบบ LLM-as-a-Judge [blog.ninprd.com]
