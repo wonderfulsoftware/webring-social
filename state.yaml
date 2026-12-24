@@ -31407,6 +31407,32 @@
     url: https://naiwaen.debuggingsoft.com/2024/09/cr-starbucks-malty-delight-chocolate-coffee-frappuccino-less-sweet-option/
   state:
     shortLink: https://link.webring.in.th/2155
+83652771ac0684ba1f8b955383d6362e:bluesky:
+  spec:
+    title: A look through my custom utilities [karnwong.me]
+    url: https://karnwong.me/posts/2026/12/a-look-through-my-custom-utilities/
+  state:
+    cid: bafyreihjfj2pap7gepg3w63sk3uc7n5f6mka53heivvvd5kapc34i6nmma
+    uri: at://did:plc:ecwx33hml33k454othdgdg5i/app.bsky.feed.post/3n5fs7bfrkc2k
+83652771ac0684ba1f8b955383d6362e:facebook:
+  spec:
+    title: A look through my custom utilities [karnwong.me]
+    url: https://karnwong.me/posts/2026/12/a-look-through-my-custom-utilities/
+  state:
+    id: '100746876247412_1175249175464323'
+    url: https://www.facebook.com/100683012920950/posts/1175249175464323
+83652771ac0684ba1f8b955383d6362e:mastodon:
+  spec:
+    title: A look through my custom utilities [karnwong.me]
+    url: https://karnwong.me/posts/2026/12/a-look-through-my-custom-utilities/
+  state:
+    id: '117840635759653060'
+    url: https://mastodon.in.th/@webring/117840635759653060
+83652771ac0684ba1f8b955383d6362e:shorturl:
+  spec:
+    url: https://karnwong.me/posts/2026/12/a-look-through-my-custom-utilities/
+  state:
+    shortLink: https://link.webring.in.th/3653
 83662b2d5ecaff5fb0725015bc135c07:bluesky:
   spec:
     title: เมื่อ Langchain 1.0 ปล่อยออกมา งานจึงเข้า !! [somkiat.cc]
