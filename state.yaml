@@ -38295,6 +38295,32 @@
     url: https://www.somkiat.cc/note-scale-postgresql-at-openai/
   state:
     shortLink: https://link.webring.in.th/2935
+9fd6dc26ebead0d75d35462959ebd5d4:bluesky:
+  spec:
+    title: ผีหลอก เมื่ออยู่ๆ Jenkins Job ที่ลบไปแล้วดันทำงานเฉยๆ [debuggingsoft.com]
+    url: https://naiwaen.debuggingsoft.com/2026/12/jenkins-ghosting-the-deleted-job-is-still-showing-up-th/
+  state:
+    cid: bafyreicvisgfar2y2h5xbwkcsupohkdgihahqpjd3zbl3jnde4bslzza3y
+    uri: at://did:plc:ecwx33hml33k454othdgdg5i/app.bsky.feed.post/3n5j6z2bagd2c
+9fd6dc26ebead0d75d35462959ebd5d4:facebook:
+  spec:
+    title: ผีหลอก เมื่ออยู่ๆ Jenkins Job ที่ลบไปแล้วดันทำงานเฉยๆ [debuggingsoft.com]
+    url: https://naiwaen.debuggingsoft.com/2026/12/jenkins-ghosting-the-deleted-job-is-still-showing-up-th/
+  state:
+    id: '100746876247412_1176795211976386'
+    url: https://www.facebook.com/100683012920950/posts/1176795211976386
+9fd6dc26ebead0d75d35462959ebd5d4:mastodon:
+  spec:
+    title: ผีหลอก เมื่ออยู่ๆ Jenkins Job ที่ลบไปแล้วดันทำงานเฉยๆ [debuggingsoft.com]
+    url: https://naiwaen.debuggingsoft.com/2026/12/jenkins-ghosting-the-deleted-job-is-still-showing-up-th/
+  state:
+    id: '117848292282311305'
+    url: https://mastodon.in.th/@webring/117848292282311305
+9fd6dc26ebead0d75d35462959ebd5d4:shorturl:
+  spec:
+    url: https://naiwaen.debuggingsoft.com/2026/12/jenkins-ghosting-the-deleted-job-is-still-showing-up-th/
+  state:
+    shortLink: https://link.webring.in.th/3656
 9fecd482c6cffadbbf2143f85406222b:bluesky:
   spec:
     title: Thought dump on doing side project [yuttakhanb.dev]
