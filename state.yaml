@@ -14342,6 +14342,32 @@
     url: https://karnwong.me/posts/2024/01/what-is-platform-engineering/
   state:
     shortLink: https://link.webring.in.th/1729
+3cdd80cd4516e5beacfd319659bb23ea:bluesky:
+  spec:
+    title: 'ศัพท์ AI ที่ต้องรู้: Model, Harness, Skill, Context, MCP [mikkipastel.com]'
+    url: https://www.mikkipastel.com/ai-word-model-harness-skill-context/
+  state:
+    cid: bafyreicra23prywe2vrgjd4b26ozti5owblpnfd6sel6drbi5q3x2d5fee
+    uri: at://did:plc:ecwx33hml33k454othdgdg5i/app.bsky.feed.post/3n5icroindi2s
+3cdd80cd4516e5beacfd319659bb23ea:facebook:
+  spec:
+    title: 'ศัพท์ AI ที่ต้องรู้: Model, Harness, Skill, Context, MCP [mikkipastel.com]'
+    url: https://www.mikkipastel.com/ai-word-model-harness-skill-context/
+  state:
+    id: '100746876247412_1176356992020208'
+    url: https://www.facebook.com/100683012920950/posts/1176356992020208
+3cdd80cd4516e5beacfd319659bb23ea:mastodon:
+  spec:
+    title: 'ศัพท์ AI ที่ต้องรู้: Model, Harness, Skill, Context, MCP [mikkipastel.com]'
+    url: https://www.mikkipastel.com/ai-word-model-harness-skill-context/
+  state:
+    id: '117846305750735290'
+    url: https://mastodon.in.th/@webring/117846305750735290
+3cdd80cd4516e5beacfd319659bb23ea:shorturl:
+  spec:
+    url: https://www.mikkipastel.com/ai-word-model-harness-skill-context/
+  state:
+    shortLink: https://link.webring.in.th/3655
 3cddafb85f764cdc1e8be7fc85256853:bluesky:
   spec:
     title: '[C#] Semantic Kernel – Error System.Text.Json.JsonException: The JSON value could not be converted to System.String. Path: $.properties.month.type [debuggingsoft.com]'
