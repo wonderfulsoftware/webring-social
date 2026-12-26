@@ -20056,6 +20056,32 @@
     url: https://lucian.solutions/blog/foodreview-fats-angry
   state:
     shortLink: https://link.webring.in.th/2203
+563d35914c584fe85ff3565035688f28:bluesky:
+  spec:
+    title: Working how to work ภาค 2 [yothinix.com]
+    url: https://yothinix.com/working-how-to-work-2/
+  state:
+    cid: bafyreibir463tkmzowlsm2wzivlplr4732qgcdchu6j56xmqo5ea3lqtou
+    uri: at://did:plc:ecwx33hml33k454othdgdg5i/app.bsky.feed.post/3n5krpc6i5y2g
+563d35914c584fe85ff3565035688f28:facebook:
+  spec:
+    title: Working how to work ภาค 2 [yothinix.com]
+    url: https://yothinix.com/working-how-to-work-2/
+  state:
+    id: '100746876247412_1177380235251217'
+    url: https://www.facebook.com/100683012920950/posts/1177380235251217
+563d35914c584fe85ff3565035688f28:mastodon:
+  spec:
+    title: Working how to work ภาค 2 [yothinix.com]
+    url: https://yothinix.com/working-how-to-work-2/
+  state:
+    id: '117851859747257629'
+    url: https://mastodon.in.th/@webring/117851859747257629
+563d35914c584fe85ff3565035688f28:shorturl:
+  spec:
+    url: https://yothinix.com/working-how-to-work-2/
+  state:
+    shortLink: https://link.webring.in.th/3657
 565d2da2ae98b67e134554eff8dbd5c8:bluesky:
   spec:
     title: ทำความรู้จัก Cloudflare WARP กัน [mikkipastel.com]
