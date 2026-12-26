@@ -24721,6 +24721,32 @@
     url: https://kusumotolab.com/recap-domain-driven-design-from-aws-thailand/
   state:
     shortLink: https://webring.page.link/YFeA
+6871591492714ce24b6bd3fec6692a09:bluesky:
+  spec:
+    title: 2026 — ปีที่ AI เดินได้เร็วกว่าความคิดของเรา [myifew.com]
+    url: https://myifew.com/8769/ai-year-in-review-2026/
+  state:
+    cid: bafyreieptw263l256wwsc3vv4usytr3ojfvkqzuifixnknytnfmeyc34gy
+    uri: at://did:plc:ecwx33hml33k454othdgdg5i/app.bsky.feed.post/3n5lmawwdco2o
+6871591492714ce24b6bd3fec6692a09:facebook:
+  spec:
+    title: 2026 — ปีที่ AI เดินได้เร็วกว่าความคิดของเรา [myifew.com]
+    url: https://myifew.com/8769/ai-year-in-review-2026/
+  state:
+    id: '100746876247412_1177787085210532'
+    url: https://www.facebook.com/100683012920950/posts/1177787085210532
+6871591492714ce24b6bd3fec6692a09:mastodon:
+  spec:
+    title: 2026 — ปีที่ AI เดินได้เร็วกว่าความคิดของเรา [myifew.com]
+    url: https://myifew.com/8769/ai-year-in-review-2026/
+  state:
+    id: '117853727905799125'
+    url: https://mastodon.in.th/@webring/117853727905799125
+6871591492714ce24b6bd3fec6692a09:shorturl:
+  spec:
+    url: https://myifew.com/8769/ai-year-in-review-2026/
+  state:
+    shortLink: https://link.webring.in.th/3658
 68b2eb112c3ff74bc3d767cbb25bf827:bluesky:
   spec:
     title: 'แนะนำ Course 5-Day AI Agents: Intensive Vibe Coding Course With Google [somkiat.cc]'
