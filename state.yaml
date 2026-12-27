@@ -18976,21 +18976,21 @@
     shortLink: https://link.webring.in.th/2694
 51c3d8a5211236f3ff18466d11c65c6e:bluesky:
   spec:
-    title: I Rebuilt My AI Second Brain and Measured the Tokens [fasu.dev]
+    title: I rebuilt my AI second brain and counted tokens [fasu.dev]
     url: https://fasu.dev/writings/i-rebuilt-my-ai-second-brain-and-measured-the-tokens/
   state:
     cid: bafyreiaz66qx7zibcod7zmtfad7ufz5nnvecofrnugsd3q7ggf33ya2oca
     uri: at://did:plc:ecwx33hml33k454othdgdg5i/app.bsky.feed.post/3n46eu4iuj32u
 51c3d8a5211236f3ff18466d11c65c6e:facebook:
   spec:
-    title: I Rebuilt My AI Second Brain and Measured the Tokens [fasu.dev]
+    title: I rebuilt my AI second brain and counted tokens [fasu.dev]
     url: https://fasu.dev/writings/i-rebuilt-my-ai-second-brain-and-measured-the-tokens/
   state:
     id: '100746876247412_1158518277137413'
     url: https://www.facebook.com/100683012920950/posts/1158518277137413
 51c3d8a5211236f3ff18466d11c65c6e:mastodon:
   spec:
-    title: I Rebuilt My AI Second Brain and Measured the Tokens [fasu.dev]
+    title: I rebuilt my AI second brain and counted tokens [fasu.dev]
     url: https://fasu.dev/writings/i-rebuilt-my-ai-second-brain-and-measured-the-tokens/
   state:
     id: '117751876035446790'
@@ -59649,6 +59649,32 @@ fa6cc51098bb916e09966214732aa018:shorturl:
     url: https://naiwaen.debuggingsoft.com/2023/10/az-104-prerequisites-for-azure-administrators/
   state:
     shortLink: https://webring.page.link/rDdQ
+fa7faa0cb8a96ef57f084db6f14bccbe:bluesky:
+  spec:
+    title: หัวหน้าทีมขอให้ผมหาแอปโน้ต ผมเลยสร้างเองกับ Claude แต่เธอก็ยังลืมว่ามีมันอยู่ [creaml4tt3.me]
+    url: https://creaml4tt3.me/blogs/why-i-built-thoth-notes-app-with-claude
+  state:
+    cid: bafyreib4vtrxa5ecwikdvlrhj5tmh62qhu2f74dnz347se6fhqo2ehmugu
+    uri: at://did:plc:ecwx33hml33k454othdgdg5i/app.bsky.feed.post/3n5ndljjec32g
+fa7faa0cb8a96ef57f084db6f14bccbe:facebook:
+  spec:
+    title: หัวหน้าทีมขอให้ผมหาแอปโน้ต ผมเลยสร้างเองกับ Claude แต่เธอก็ยังลืมว่ามีมันอยู่ [creaml4tt3.me]
+    url: https://creaml4tt3.me/blogs/why-i-built-thoth-notes-app-with-claude
+  state:
+    id: '100746876247412_1178435275145713'
+    url: https://www.facebook.com/100683012920950/posts/1178435275145713
+fa7faa0cb8a96ef57f084db6f14bccbe:mastodon:
+  spec:
+    title: หัวหน้าทีมขอให้ผมหาแอปโน้ต ผมเลยสร้างเองกับ Claude แต่เธอก็ยังลืมว่ามีมันอยู่ [creaml4tt3.me]
+    url: https://creaml4tt3.me/blogs/why-i-built-thoth-notes-app-with-claude
+  state:
+    id: '117857621491344378'
+    url: https://mastodon.in.th/@webring/117857621491344378
+fa7faa0cb8a96ef57f084db6f14bccbe:shorturl:
+  spec:
+    url: https://creaml4tt3.me/blogs/why-i-built-thoth-notes-app-with-claude
+  state:
+    shortLink: https://link.webring.in.th/3659
 faca33682862facd52ea03a0f689f59d:bluesky:
   spec:
     title: ใช้ WebFlux กับ GraphQL [poolsawat.com]
