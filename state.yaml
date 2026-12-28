@@ -12079,6 +12079,32 @@
     url: https://www.poolsawat.com/tdd-test-driven-development-%e0%b8%84%e0%b8%b7%e0%b8%ad%e0%b8%ad%e0%b8%b0%e0%b9%84%e0%b8%a3-%e0%b8%a1%e0%b8%b5%e0%b8%9b%e0%b8%a3%e0%b8%b0%e0%b9%82%e0%b8%a2%e0%b8%8a%e0%b8%99%e0%b9%8c%e0%b8%88/
   state:
     shortLink: https://link.webring.in.th/2690
+33532fc31199ee268f51bd3957ec2ed7:bluesky:
+  spec:
+    title: ลอง Nanbeige4.3-3B-GGUF ทำไมมันใช้แต่ CPU บน 5070TI [debuggingsoft.com]
+    url: https://naiwaen.debuggingsoft.com/2026/12/why-nanbeige4-3-3b-use-only-cpu-tune-5070ti/
+  state:
+    cid: bafyreietqyl6vxwgoqjgc753ab7f64sawuzfo7yrl4u5ojxoswbxlxfzpi
+    uri: at://did:plc:ecwx33hml33k454othdgdg5i/app.bsky.feed.post/3n5pxf5ckqu2k
+33532fc31199ee268f51bd3957ec2ed7:facebook:
+  spec:
+    title: ลอง Nanbeige4.3-3B-GGUF ทำไมมันใช้แต่ CPU บน 5070TI [debuggingsoft.com]
+    url: https://naiwaen.debuggingsoft.com/2026/12/why-nanbeige4-3-3b-use-only-cpu-tune-5070ti/
+  state:
+    id: '100746876247412_1179489078373666'
+    url: https://www.facebook.com/100683012920950/posts/1179489078373666
+33532fc31199ee268f51bd3957ec2ed7:mastodon:
+  spec:
+    title: ลอง Nanbeige4.3-3B-GGUF ทำไมมันใช้แต่ CPU บน 5070TI [debuggingsoft.com]
+    url: https://naiwaen.debuggingsoft.com/2026/12/why-nanbeige4-3-3b-use-only-cpu-tune-5070ti/
+  state:
+    id: '117863518490426014'
+    url: https://mastodon.in.th/@webring/117863518490426014
+33532fc31199ee268f51bd3957ec2ed7:shorturl:
+  spec:
+    url: https://naiwaen.debuggingsoft.com/2026/12/why-nanbeige4-3-3b-use-only-cpu-tune-5070ti/
+  state:
+    shortLink: https://link.webring.in.th/3660
 3377ad53db13524da7f2a7dd289dea98:bluesky:
   spec:
     title: ผูกเปลยังไงให้นอนสบาย ไม่หงาย ไม่ปวดหลัง? 7 เทคนิคเซ็ตเปลเดินป่าที่มือใหม่ควรรู้ [myifew.com]
