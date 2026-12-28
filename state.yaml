@@ -49587,6 +49587,32 @@ ce817cbbd1783fbbaab630396dbe6677:shorturl:
     url: https://www.mikkipastel.com/notebooklm-gemini/
   state:
     shortLink: https://link.webring.in.th/2899
+ce99d1ed7ff53b5f2a3d62dc3479ff52:bluesky:
+  spec:
+    title: ทำความรู้จักกับ Property-Based Testing (PBT) [somkiat.cc]
+    url: https://www.somkiat.cc/property-based-testing/
+  state:
+    cid: bafyreidyxpoxr7okilygnch5zvbimudcp6sfegmx2vgebizyffuubky57a
+    uri: at://did:plc:ecwx33hml33k454othdgdg5i/app.bsky.feed.post/3n5r4tbg7zf2o
+ce99d1ed7ff53b5f2a3d62dc3479ff52:facebook:
+  spec:
+    title: ทำความรู้จักกับ Property-Based Testing (PBT) [somkiat.cc]
+    url: https://www.somkiat.cc/property-based-testing/
+  state:
+    id: '100746876247412_1180018478320726'
+    url: https://www.facebook.com/100683012920950/posts/1180018478320726
+ce99d1ed7ff53b5f2a3d62dc3479ff52:mastodon:
+  spec:
+    title: ทำความรู้จักกับ Property-Based Testing (PBT) [somkiat.cc]
+    url: https://www.somkiat.cc/property-based-testing/
+  state:
+    id: '117866153177639207'
+    url: https://mastodon.in.th/@webring/117866153177639207
+ce99d1ed7ff53b5f2a3d62dc3479ff52:shorturl:
+  spec:
+    url: https://www.somkiat.cc/property-based-testing/
+  state:
+    shortLink: https://link.webring.in.th/3661
 ceb4f776701cd5fba42a49796dd183ba:facebook:
   spec:
     title: น่าสนใจสำหรับตารางเครื่องมือสำหรับ Kubernetes [somkiat.cc]
