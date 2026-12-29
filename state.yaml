@@ -36758,6 +36758,32 @@
     url: https://myifew.com/7660/aigle-%e0%b8%84%e0%b8%b7%e0%b8%ad%e0%b9%81%e0%b8%9a%e0%b8%a3%e0%b8%99%e0%b8%94%e0%b9%8c%e0%b8%ad%e0%b8%b0%e0%b9%84%e0%b8%a3-%e0%b8%97%e0%b8%b3%e0%b9%84%e0%b8%a1%e0%b9%80%e0%b8%a3%e0%b8%b4%e0%b9%88-2/
   state:
     shortLink: https://link.webring.in.th/3230
+98bedec34847b355b703ef02b48e7660:bluesky:
+  spec:
+    title: 22 ชั่วโมงกับการทดสอบ Local AI บน Mac mini M5 Pro [myifew.com]
+    url: https://myifew.com/8784/benchmark-local-ai-mac-mini-m5-pro/
+  state:
+    cid: bafyreiabt2u7lmljoarp7m2u366rwjy7cjxmtsuw46envpujht6lfwz3ua
+    uri: at://did:plc:ecwx33hml33k454othdgdg5i/app.bsky.feed.post/3n5sgk74uzn2u
+98bedec34847b355b703ef02b48e7660:facebook:
+  spec:
+    title: 22 ชั่วโมงกับการทดสอบ Local AI บน Mac mini M5 Pro [myifew.com]
+    url: https://myifew.com/8784/benchmark-local-ai-mac-mini-m5-pro/
+  state:
+    id: '100746876247412_1180523924936848'
+    url: https://www.facebook.com/100683012920950/posts/1180523924936848
+98bedec34847b355b703ef02b48e7660:mastodon:
+  spec:
+    title: 22 ชั่วโมงกับการทดสอบ Local AI บน Mac mini M5 Pro [myifew.com]
+    url: https://myifew.com/8784/benchmark-local-ai-mac-mini-m5-pro/
+  state:
+    id: '117869088679032965'
+    url: https://mastodon.in.th/@webring/117869088679032965
+98bedec34847b355b703ef02b48e7660:shorturl:
+  spec:
+    url: https://myifew.com/8784/benchmark-local-ai-mac-mini-m5-pro/
+  state:
+    shortLink: https://link.webring.in.th/3662
 98f46ce275be3277317d121f985e53fc:bluesky:
   spec:
     title: SSD Scope for Mac [chakkritton.com]
