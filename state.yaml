@@ -60406,6 +60406,32 @@ fe322b855cd91128f230f9f87e0fa24f:shorturl:
     url: https://www.poolsawat.com/%e0%b8%84%e0%b8%b3%e0%b8%aa%e0%b8%b1%e0%b9%88%e0%b8%87-sql-%e0%b8%9e%e0%b8%b7%e0%b9%89%e0%b8%99%e0%b8%90%e0%b8%b2%e0%b8%99-create-table-insert-update-delete-select/
   state:
     shortLink: https://link.webring.in.th/2781
+fe474276834d0fe4b7dd209e8188f740:bluesky:
+  spec:
+    title: Transformer ต่างกับ Looped Transformer อย่างไร [debuggingsoft.com]
+    url: https://naiwaen.debuggingsoft.com/2026/12/transformer-vs-looped-transformer/
+  state:
+    cid: bafyreicy3zddvf22giz7dw7tlg7whgfxebbix3vw42vnzcscl5n2ondi3m
+    uri: at://did:plc:ecwx33hml33k454othdgdg5i/app.bsky.feed.post/3n5vtui4dbk2f
+fe474276834d0fe4b7dd209e8188f740:facebook:
+  spec:
+    title: Transformer ต่างกับ Looped Transformer อย่างไร [debuggingsoft.com]
+    url: https://naiwaen.debuggingsoft.com/2026/12/transformer-vs-looped-transformer/
+  state:
+    id: '100746876247412_1181984668124107'
+    url: https://www.facebook.com/100683012920950/posts/1181984668124107
+fe474276834d0fe4b7dd209e8188f740:mastodon:
+  spec:
+    title: Transformer ต่างกับ Looped Transformer อย่างไร [debuggingsoft.com]
+    url: https://naiwaen.debuggingsoft.com/2026/12/transformer-vs-looped-transformer/
+  state:
+    id: '117876781506443990'
+    url: https://mastodon.in.th/@webring/117876781506443990
+fe474276834d0fe4b7dd209e8188f740:shorturl:
+  spec:
+    url: https://naiwaen.debuggingsoft.com/2026/12/transformer-vs-looped-transformer/
+  state:
+    shortLink: https://link.webring.in.th/3664
 fe4a245e5e48be95a259df2927b47550:bluesky:
   spec:
     title: แนะนำการใช้งาน MokAPI [somkiat.cc]
