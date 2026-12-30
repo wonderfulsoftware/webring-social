@@ -3831,6 +3831,32 @@
     url: https://www.somkiat.cc/hello-reylo-import-sql/
   state:
     shortLink: https://link.webring.in.th/3571
+10346f1564855123715391162df99307:bluesky:
+  spec:
+    title: 2026 Year In Review [blog.ninprd.com]
+    url: https://blog.ninprd.com/blog/2026-year-in-review/
+  state:
+    cid: bafyreihhgo35zmld4dpqndyb6xscbp7rnirqcwe6x2ubjg6ploixdhoh54
+    uri: at://did:plc:ecwx33hml33k454othdgdg5i/app.bsky.feed.post/3n5uwildh4x2h
+10346f1564855123715391162df99307:facebook:
+  spec:
+    title: 2026 Year In Review [blog.ninprd.com]
+    url: https://blog.ninprd.com/blog/2026-year-in-review/
+  state:
+    id: '100746876247412_1181541494835091'
+    url: https://www.facebook.com/100683012920950/posts/1181541494835091
+10346f1564855123715391162df99307:mastodon:
+  spec:
+    title: 2026 Year In Review [blog.ninprd.com]
+    url: https://blog.ninprd.com/blog/2026-year-in-review/
+  state:
+    id: '117874714831839301'
+    url: https://mastodon.in.th/@webring/117874714831839301
+10346f1564855123715391162df99307:shorturl:
+  spec:
+    url: https://blog.ninprd.com/blog/2026-year-in-review/
+  state:
+    shortLink: https://link.webring.in.th/3663
 1036e62b50764b517dd8d548b4c1b020:bluesky:
   spec:
     title: 'Claude Code :: ทำความรู้จักกับ Permission mode กัน (Auto mode) [somkiat.cc]'
