@@ -60380,6 +60380,32 @@ fded27a275c0ab5923370e23e7a5b37e:shorturl:
     url: https://blog.ninprd.com/blog/even-though-im-not-here-company-still-running-properly/
   state:
     shortLink: https://link.webring.in.th/1921
+fe0ad33427dda25d51589f97e87f7f88:bluesky:
+  spec:
+    title: Why a LINE bot shows "Read" but never replies [fasu.dev]
+    url: https://fasu.dev/writings/why-a-line-bot-shows-read-but-never-replies/
+  state:
+    cid: bafyreigk2qljpo6amjllggrhwxd3pix4bou74i54e2vrtvomp55pt3j37a
+    uri: at://did:plc:ecwx33hml33k454othdgdg5i/app.bsky.feed.post/3n5yfrcgpvg2e
+fe0ad33427dda25d51589f97e87f7f88:facebook:
+  spec:
+    title: Why a LINE bot shows "Read" but never replies [fasu.dev]
+    url: https://fasu.dev/writings/why-a-line-bot-shows-read-but-never-replies/
+  state:
+    id: '100746876247412_1183161154673125'
+    url: https://www.facebook.com/100683012920950/posts/1183161154673125
+fe0ad33427dda25d51589f97e87f7f88:mastodon:
+  spec:
+    title: Why a LINE bot shows "Read" but never replies [fasu.dev]
+    url: https://fasu.dev/writings/why-a-line-bot-shows-read-but-never-replies/
+  state:
+    id: '117882544813652948'
+    url: https://mastodon.in.th/@webring/117882544813652948
+fe0ad33427dda25d51589f97e87f7f88:shorturl:
+  spec:
+    url: https://fasu.dev/writings/why-a-line-bot-shows-read-but-never-replies/
+  state:
+    shortLink: https://link.webring.in.th/3666
 fe252007c06196f8b1bcfac74f752f55:bluesky:
   spec:
     title: วันจันทร์ที่ชมพูนั่งดูตัวเลข — เมื่อพอร์ตลงทุนเล่าเรื่องที่ตำราไม่เคยสอน [myifew.com]
