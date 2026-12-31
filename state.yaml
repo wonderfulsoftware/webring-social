@@ -55580,6 +55580,32 @@ e97466bab49ba5fddaeacc4905684b85:shorturl:
     url: https://nitpum.com/post/install-playstore-app-on-none-playstore-device/
   state:
     shortLink: https://link.webring.in.th/2984
+e97ed20a6154846e4c2edc3b93d85b01:bluesky:
+  spec:
+    title: RMF ที่ถืออยู่ สลับไปธีมไหนได้บ้าง? เช็กได้ครบทุก บลจ. ในหน้าเดียว [mymoneytoolkit.app]
+    url: https://mymoneytoolkit.app/posts/rmf-theme
+  state:
+    cid: bafyreidrajm7netxpxkbk4ds6kl2gmcvs5c6vz6lwmqc3gqphy7es4qiba
+    uri: at://did:plc:ecwx33hml33k454othdgdg5i/app.bsky.feed.post/3n5xghesnjr2g
+e97ed20a6154846e4c2edc3b93d85b01:facebook:
+  spec:
+    title: RMF ที่ถืออยู่ สลับไปธีมไหนได้บ้าง? เช็กได้ครบทุก บลจ. ในหน้าเดียว [mymoneytoolkit.app]
+    url: https://mymoneytoolkit.app/posts/rmf-theme
+  state:
+    id: '100746876247412_1182600498062524'
+    url: https://www.facebook.com/100683012920950/posts/1182600498062524
+e97ed20a6154846e4c2edc3b93d85b01:mastodon:
+  spec:
+    title: RMF ที่ถืออยู่ สลับไปธีมไหนได้บ้าง? เช็กได้ครบทุก บลจ. ในหน้าเดียว [mymoneytoolkit.app]
+    url: https://mymoneytoolkit.app/posts/rmf-theme
+  state:
+    id: '117880341419632593'
+    url: https://mastodon.in.th/@webring/117880341419632593
+e97ed20a6154846e4c2edc3b93d85b01:shorturl:
+  spec:
+    url: https://mymoneytoolkit.app/posts/rmf-theme
+  state:
+    shortLink: https://link.webring.in.th/3665
 e98225653ec2dc395aed60f883d0bebf:facebook:
   spec:
     title: Auto-merging dependabot PRs [dt.in.th]
