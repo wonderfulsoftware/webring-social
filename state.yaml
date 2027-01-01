@@ -21758,6 +21758,32 @@
     url: https://blog.ninprd.com/blog/wordpress-basic-iii/
   state:
     shortLink: https://link.webring.in.th/1998
+5c90567cded218b3d5d414c2520f55c6:bluesky:
+  spec:
+    title: ช่องเย็น แม่วงก์ จุดพักบนภูเขาที่หนูอยากชวนทำความรู้จัก [myifew.com]
+    url: https://myifew.com/8796/%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%80%e0%b8%a2%e0%b9%87%e0%b8%99-%e0%b9%81%e0%b8%a1%e0%b9%88%e0%b8%a7%e0%b8%87%e0%b8%81%e0%b9%8c-%e0%b8%88%e0%b8%b8%e0%b8%94%e0%b8%9e%e0%b8%b1%e0%b8%81%e0%b8%9a/
+  state:
+    cid: bafyreibm74qorpbjk7jtsi2u5qrwcd5kbrynzwn4sudmynjx7n7odsuwfe
+    uri: at://did:plc:ecwx33hml33k454othdgdg5i/app.bsky.feed.post/3n62w3uxtlv27
+5c90567cded218b3d5d414c2520f55c6:facebook:
+  spec:
+    title: ช่องเย็น แม่วงก์ จุดพักบนภูเขาที่หนูอยากชวนทำความรู้จัก [myifew.com]
+    url: https://myifew.com/8796/%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%80%e0%b8%a2%e0%b9%87%e0%b8%99-%e0%b9%81%e0%b8%a1%e0%b9%88%e0%b8%a7%e0%b8%87%e0%b8%81%e0%b9%8c-%e0%b8%88%e0%b8%b8%e0%b8%94%e0%b8%9e%e0%b8%b1%e0%b8%81%e0%b8%9a/
+  state:
+    id: '100746876247412_1184358387886735'
+    url: https://www.facebook.com/100683012920950/posts/1184358387886735
+5c90567cded218b3d5d414c2520f55c6:mastodon:
+  spec:
+    title: ช่องเย็น แม่วงก์ จุดพักบนภูเขาที่หนูอยากชวนทำความรู้จัก [myifew.com]
+    url: https://myifew.com/8796/%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%80%e0%b8%a2%e0%b9%87%e0%b8%99-%e0%b9%81%e0%b8%a1%e0%b9%88%e0%b8%a7%e0%b8%87%e0%b8%81%e0%b9%8c-%e0%b8%88%e0%b8%b8%e0%b8%94%e0%b8%9e%e0%b8%b1%e0%b8%81%e0%b8%9a/
+  state:
+    id: '117888197272240115'
+    url: https://mastodon.in.th/@webring/117888197272240115
+5c90567cded218b3d5d414c2520f55c6:shorturl:
+  spec:
+    url: https://myifew.com/8796/%e0%b8%8a%e0%b9%88%e0%b8%ad%e0%b8%87%e0%b9%80%e0%b8%a2%e0%b9%87%e0%b8%99-%e0%b9%81%e0%b8%a1%e0%b9%88%e0%b8%a7%e0%b8%87%e0%b8%81%e0%b9%8c-%e0%b8%88%e0%b8%b8%e0%b8%94%e0%b8%9e%e0%b8%b1%e0%b8%81%e0%b8%9a/
+  state:
+    shortLink: https://link.webring.in.th/3668
 5cb39f80f9b662c31567faced7efe939:bluesky:
   spec:
     title: 'LangExtract :: ทำการแปลงข้อมูลจาก unstructured มาเป็น structure [somkiat.cc]'
