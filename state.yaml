@@ -28129,6 +28129,32 @@
     url: https://www.somkiat.cc/warp-mcp-search-tool/
   state:
     shortLink: https://link.webring.in.th/2914
+76b3f885aa1b0ae227869c5295631e9c:bluesky:
+  spec:
+    title: ส่งแล้ว ใครทำต่อ? ออกแบบสถานะคำขอกู้ให้คนอ่านรู้เรื่อง [warongkon.dev]
+    url: https://warongkon.dev/loan-status-ux/
+  state:
+    cid: bafyreift55loqxnjiare73wwajgly3vxry2yzmzbywhjc3vqsamklyegse
+    uri: at://did:plc:ecwx33hml33k454othdgdg5i/app.bsky.feed.post/3n5zyodczry2j
+76b3f885aa1b0ae227869c5295631e9c:facebook:
+  spec:
+    title: ส่งแล้ว ใครทำต่อ? ออกแบบสถานะคำขอกู้ให้คนอ่านรู้เรื่อง [warongkon.dev]
+    url: https://warongkon.dev/loan-status-ux/
+  state:
+    id: '100746876247412_1183918954597345'
+    url: https://www.facebook.com/100683012920950/posts/1183918954597345
+76b3f885aa1b0ae227869c5295631e9c:mastodon:
+  spec:
+    title: ส่งแล้ว ใครทำต่อ? ออกแบบสถานะคำขอกู้ให้คนอ่านรู้เรื่อง [warongkon.dev]
+    url: https://warongkon.dev/loan-status-ux/
+  state:
+    id: '117886127122309403'
+    url: https://mastodon.in.th/@webring/117886127122309403
+76b3f885aa1b0ae227869c5295631e9c:shorturl:
+  spec:
+    url: https://warongkon.dev/loan-status-ux/
+  state:
+    shortLink: https://link.webring.in.th/3667
 76b65391d44572174157706578afa1cf:facebook:
   spec:
     title: ทำงานไม่มีเวลา แล้วจะทำ content ยังไงให้ปัง โดยคุณอิง ดาริน [mikkipastel.com]
