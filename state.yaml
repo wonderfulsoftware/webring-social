@@ -46104,6 +46104,32 @@ c047ae678f0b281a651b79d0ceecfece:shorturl:
     url: https://myifew.com/8567/%e0%b9%80%e0%b8%9b%e0%b8%a3%e0%b8%b5%e0%b8%a2%e0%b8%9a%e0%b9%80%e0%b8%97%e0%b8%b5%e0%b8%a2%e0%b8%9a-bear-canister-%e0%b8%aa%e0%b8%b3%e0%b8%ab%e0%b8%a3%e0%b8%b1%e0%b8%9a-backpacking-%e0%b8%9b%e0%b8%b5/
   state:
     shortLink: https://link.webring.in.th/3511
+c049629934823a1317aea7c1f5b82a1b:bluesky:
+  spec:
+    title: Recap 2026 [mikkipastel.com]
+    url: https://www.mikkipastel.com/recap-2026/
+  state:
+    cid: bafyreieipestpkmszpbkl6qy6ft3a5mtlquxof2x456ratiuvth5avbd4e
+    uri: at://did:plc:ecwx33hml33k454othdgdg5i/app.bsky.feed.post/3n64gp5o3fy2s
+c049629934823a1317aea7c1f5b82a1b:facebook:
+  spec:
+    title: Recap 2026 [mikkipastel.com]
+    url: https://www.mikkipastel.com/recap-2026/
+  state:
+    id: '100746876247412_1184935061162401'
+    url: https://www.facebook.com/100683012920950/posts/1184935061162401
+c049629934823a1317aea7c1f5b82a1b:mastodon:
+  spec:
+    title: Recap 2026 [mikkipastel.com]
+    url: https://www.mikkipastel.com/recap-2026/
+  state:
+    id: '117891617722690839'
+    url: https://mastodon.in.th/@webring/117891617722690839
+c049629934823a1317aea7c1f5b82a1b:shorturl:
+  spec:
+    url: https://www.mikkipastel.com/recap-2026/
+  state:
+    shortLink: https://link.webring.in.th/3669
 c04dfe0b554c94ec9d09046503f2cd9b:facebook:
   spec:
     title: '[CR] สมหมายข้าวมันไก่ [debuggingsoft.com]'
